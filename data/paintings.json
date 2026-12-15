@@ -1,0 +1,38 @@
+[
+  {
+    "id": "painting-chujing",
+    "title": "《出警图》",
+    "period": "明代宫廷",
+    "description": "明代宫廷画《出警图》的网络公开本，画皇帝出京的仪仗。与《入跸图》成对。这里用作明朝宫廷仪仗的图像，不把它当成某一次战役的写实记录。",
+    "image": "Historical_Materials/03_images/paintings/chujing-tu.jpg",
+    "sourceId": "commons-painting-chujing",
+    "license": "Public domain",
+    "credit": "国立故宫博物院藏；Wikimedia Commons 文件 Departure Herald-Ming Dynasty.jpg，标为公有领域",
+    "relatedEventIds": []
+  },
+  {
+    "id": "painting-nandu",
+    "title": "《南都繁会图》",
+    "period": "明代",
+    "description": "传仇英《南都繁会图》的一段，画南京市井、店铺和舟车。用作明朝城市生活的图像。图上的招幌和人物是画工场景，不当成某一年的人口或商业统计。",
+    "image": "Historical_Materials/03_images/paintings/nandu-fanhui.jpg",
+    "sourceId": "commons-painting-nandu",
+    "license": "Public domain",
+    "credit": "中国国家博物馆藏，传仇英；Wikimedia Commons 文件《南都繁會圖 01.jpg》，标为公有领域",
+    "relatedEventIds": []
+  },
+  {
+    "id": "painting-kangwo",
+    "title": "《抗倭图卷》（一段）",
+    "period": "明代",
+    "description": "中国国家博物馆藏《抗倭图卷》的一段，画明代士兵与海战。用作嘉靖东南海防的图像。图卷是后来的描绘，不把它当成某一仗的战场地图。",
+    "image": "Historical_Materials/03_images/paintings/kangwo-tujuan.jpg",
+    "sourceId": "commons-painting-kangwo",
+    "license": "Public domain",
+    "credit": "中国国家博物馆藏，作者未详；Wikimedia Commons 文件《抗倭图卷1.jpg》，标为公有领域",
+    "relatedEventIds": [
+      "jiajing-wokou",
+      "hu-qi-kangwo"
+    ]
+  }
+]

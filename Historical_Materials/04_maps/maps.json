@@ -1,0 +1,79 @@
+{
+  "project": "明史·十六帝",
+  "description": "第一版地图候选。CC BY-SA 图片必须署名并同许可共享；现代示意图不等同精确历史边界。",
+  "retrievedAt": "2026-11-24T16:38:34+08:00",
+  "items": [
+    {
+      "id": "da-ming-hun-yi-tu",
+      "title": "《大明混一图》",
+      "localFile": "Historical_Materials/04_maps/da-ming-hun-yi-tu.jpg",
+      "commonsFile": "Da-ming-hun-yi-tu.jpg",
+      "license": "Public domain",
+      "author": "明代佚名",
+      "note": "明代世界地图；原图 895×786，分辨率有限，适合作为概览而非边界依据。",
+      "bytes": 505219,
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Da-ming-hun-yi-tu.jpg",
+      "retrievedAt": "2026-11-24T16:38:34+08:00"
+    },
+    {
+      "id": "kunyu-wanguo-quantu",
+      "title": "《坤舆万国全图》",
+      "localFile": "Historical_Materials/04_maps/kunyu-wanguo-quantu.jpg",
+      "commonsFile": "Kunyu Wanguo Quantu (坤輿萬國全圖).jpg",
+      "license": "Public domain",
+      "author": "利玛窦与明代合作者；东北大学图书馆狩野文库藏",
+      "note": "1602 年世界地图；展示明末全球知识交流，不是明朝疆域图。",
+      "bytes": 2855480,
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Kunyu%20Wanguo%20Quantu%20%28%E5%9D%A4%E8%BC%BF%E8%90%AC%E5%9C%8B%E5%85%A8%E5%9C%96%29.jpg",
+      "retrievedAt": "2026-11-24T16:38:34+08:00"
+    },
+    {
+      "id": "beijing-hongwu-1368",
+      "title": "明初北京城图（1368–1419）",
+      "localFile": "Historical_Materials/04_maps/beijing-hongwu-1368.jpg",
+      "commonsFile": "Beijing Ming Dynasty Map Hongwu 1368.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bairuilong",
+      "note": "现代复原示意图，非古地图；须署名并以 CC BY-SA 4.0 共享。",
+      "bytes": 957281,
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Beijing%20Ming%20Dynasty%20Map%20Hongwu%201368.jpg",
+      "retrievedAt": "2026-11-24T16:38:34+08:00"
+    },
+    {
+      "id": "beijing-yongle-1419",
+      "title": "永乐北京城图（1419–1529）",
+      "localFile": "Historical_Materials/04_maps/beijing-yongle-1419.jpg",
+      "commonsFile": "Beijing Ming Dynasty Map Yongle 1419.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bairuilong",
+      "note": "现代复原示意图，非古地图；须署名并以 CC BY-SA 4.0 共享。",
+      "bytes": 1207310,
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Beijing%20Ming%20Dynasty%20Map%20Yongle%201419.jpg",
+      "retrievedAt": "2026-11-24T16:38:34+08:00"
+    },
+    {
+      "id": "beijing-jiajing-1553",
+      "title": "嘉靖北京城图（1553）",
+      "localFile": "Historical_Materials/04_maps/beijing-jiajing-1553.jpg",
+      "commonsFile": "Beijing Ming Dynasty Map Jiajing 1553.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bairuilong",
+      "note": "现代复原示意图，非古地图；须署名并以 CC BY-SA 4.0 共享。",
+      "bytes": 1554633,
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Beijing%20Ming%20Dynasty%20Map%20Jiajing%201553.jpg",
+      "retrievedAt": "2026-11-24T16:38:34+08:00"
+    },
+    {
+      "id": "ming-1500",
+      "title": "明代疆域示意图（1500 年前后）",
+      "localFile": "Historical_Materials/04_maps/ming-1500.png",
+      "commonsFile": "Map of the Ming dynasty (1500).png",
+      "license": "CC BY-SA 4.0",
+      "author": "Wikimedia Commons contributor; base data Natural Earth",
+      "note": "现代绘制示意图；疆域是动态的，不能当作精确边界。须署名并以 CC BY-SA 4.0 共享。",
+      "bytes": 4547853,
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Map%20of%20the%20Ming%20dynasty%20%281500%29.png",
+      "retrievedAt": "2026-11-24T16:38:34+08:00"
+    }
+  ]
+}

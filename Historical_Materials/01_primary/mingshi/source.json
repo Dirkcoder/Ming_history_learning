@@ -1,0 +1,2008 @@
+{
+  "key": "mingshi",
+  "title": "明史",
+  "description": "《明史》332卷，清张廷玉等奉敕撰；本纪、志、表、列传。",
+  "source_url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2",
+  "retrieved_at": "2026-11-24T16:30:12+08:00",
+  "license": "原文属公版；维基文库转录文本按其站点许可（CC BY-SA 4.0 / GFDL）使用",
+  "volumes": 332,
+  "missing": 0,
+  "chars": 3579971,
+  "sha256": "93f373f3172ad0ec9a3158e9a6e54b1488dbd9f291f7fc7cc7187d1fc04d2ed7",
+  "files": [
+    {
+      "title": "明史/卷1",
+      "file": "juan_001",
+      "chars": 7885,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷2",
+      "file": "juan_002",
+      "chars": 9542,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷3",
+      "file": "juan_003",
+      "chars": 8956,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷4",
+      "file": "juan_004",
+      "chars": 3782,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷5",
+      "file": "juan_005",
+      "chars": 4130,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷6",
+      "file": "juan_006",
+      "chars": 6561,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷7",
+      "file": "juan_007",
+      "chars": 6178,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷8",
+      "file": "juan_008",
+      "chars": 2958,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷9",
+      "file": "juan_009",
+      "chars": 5345,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷10",
+      "file": "juan_010",
+      "chars": 6089,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷11",
+      "file": "juan_011",
+      "chars": 4822,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷12",
+      "file": "juan_012",
+      "chars": 3440,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷13",
+      "file": "juan_013",
+      "chars": 3890,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷14",
+      "file": "juan_014",
+      "chars": 3652,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷15",
+      "file": "juan_015",
+      "chars": 6494,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷16",
+      "file": "juan_016",
+      "chars": 6664,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷17",
+      "file": "juan_017",
+      "chars": 7808,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷18",
+      "file": "juan_018",
+      "chars": 6935,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷19",
+      "file": "juan_019",
+      "chars": 2584,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷20",
+      "file": "juan_020",
+      "chars": 7658,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷21",
+      "file": "juan_021",
+      "chars": 7111,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷22",
+      "file": "juan_022",
+      "chars": 4957,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷23",
+      "file": "juan_023",
+      "chars": 6684,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷24",
+      "file": "juan_024",
+      "chars": 5696,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷25",
+      "file": "juan_025",
+      "chars": 10418,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷26",
+      "file": "juan_026",
+      "chars": 13151,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷27",
+      "file": "juan_027",
+      "chars": 12407,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷28",
+      "file": "juan_028",
+      "chars": 16847,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷29",
+      "file": "juan_029",
+      "chars": 9652,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷30",
+      "file": "juan_030",
+      "chars": 16551,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷31",
+      "file": "juan_031",
+      "chars": 16679,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷32",
+      "file": "juan_032",
+      "chars": 4349,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷33",
+      "file": "juan_033",
+      "chars": 11981,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷34",
+      "file": "juan_034",
+      "chars": 407,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷35",
+      "file": "juan_035",
+      "chars": 9546,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷36",
+      "file": "juan_036",
+      "chars": 9778,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷37",
+      "file": "juan_037",
+      "chars": 9899,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷38",
+      "file": "juan_038",
+      "chars": 3435,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷39",
+      "file": "juan_039",
+      "chars": 114,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷40",
+      "file": "juan_040",
+      "chars": 27531,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷41",
+      "file": "juan_041",
+      "chars": 19966,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷42",
+      "file": "juan_042",
+      "chars": 21867,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷43",
+      "file": "juan_043",
+      "chars": 24991,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷44",
+      "file": "juan_044",
+      "chars": 25351,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷45",
+      "file": "juan_045",
+      "chars": 25353,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷46",
+      "file": "juan_046",
+      "chars": 24298,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷47",
+      "file": "juan_047",
+      "chars": 10359,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷48",
+      "file": "juan_048",
+      "chars": 9041,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷49",
+      "file": "juan_049",
+      "chars": 11064,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷50",
+      "file": "juan_050",
+      "chars": 10669,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷51",
+      "file": "juan_051",
+      "chars": 8279,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷52",
+      "file": "juan_052",
+      "chars": 6437,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷53",
+      "file": "juan_053",
+      "chars": 9824,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷54",
+      "file": "juan_054",
+      "chars": 10177,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷55",
+      "file": "juan_055",
+      "chars": 10563,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷56",
+      "file": "juan_056",
+      "chars": 8770,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷57",
+      "file": "juan_057",
+      "chars": 5297,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷58",
+      "file": "juan_058",
+      "chars": 4286,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷59",
+      "file": "juan_059",
+      "chars": 7309,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷60",
+      "file": "juan_060",
+      "chars": 12854,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷61",
+      "file": "juan_061",
+      "chars": 9782,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷62",
+      "file": "juan_062",
+      "chars": 14496,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷63",
+      "file": "juan_063",
+      "chars": 13101,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷64",
+      "file": "juan_064",
+      "chars": 4737,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷65",
+      "file": "juan_065",
+      "chars": 7820,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷66",
+      "file": "juan_066",
+      "chars": 8015,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷67",
+      "file": "juan_067",
+      "chars": 11441,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷68",
+      "file": "juan_068",
+      "chars": 8014,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷69",
+      "file": "juan_069",
+      "chars": 8621,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷70",
+      "file": "juan_070",
+      "chars": 8308,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷71",
+      "file": "juan_071",
+      "chars": 8638,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷72",
+      "file": "juan_072",
+      "chars": 19790,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷73",
+      "file": "juan_073",
+      "chars": 14087,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷74",
+      "file": "juan_074",
+      "chars": 21271,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷75",
+      "file": "juan_075",
+      "chars": 12940,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷76",
+      "file": "juan_076",
+      "chars": 11708,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷77",
+      "file": "juan_077",
+      "chars": 6551,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷78",
+      "file": "juan_078",
+      "chars": 9068,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷79",
+      "file": "juan_079",
+      "chars": 7992,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷80",
+      "file": "juan_080",
+      "chars": 12998,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷81",
+      "file": "juan_081",
+      "chars": 12121,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷82",
+      "file": "juan_082",
+      "chars": 11234,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷83",
+      "file": "juan_083",
+      "chars": 16032,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷84",
+      "file": "juan_084",
+      "chars": 14699,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷85",
+      "file": "juan_085",
+      "chars": 12998,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷86",
+      "file": "juan_086",
+      "chars": 7750,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷87",
+      "file": "juan_087",
+      "chars": 12525,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷88",
+      "file": "juan_088",
+      "chars": 15199,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷89",
+      "file": "juan_089",
+      "chars": 9028,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷90",
+      "file": "juan_090",
+      "chars": 17264,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷91",
+      "file": "juan_091",
+      "chars": 9881,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷92",
+      "file": "juan_092",
+      "chars": 12337,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷93",
+      "file": "juan_093",
+      "chars": 12687,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷94",
+      "file": "juan_094",
+      "chars": 12397,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷95",
+      "file": "juan_095",
+      "chars": 7257,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷96",
+      "file": "juan_096",
+      "chars": 15063,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷97",
+      "file": "juan_097",
+      "chars": 20862,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷98",
+      "file": "juan_098",
+      "chars": 14740,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷99",
+      "file": "juan_099",
+      "chars": 19622,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷100",
+      "file": "juan_100",
+      "chars": 19607,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷101",
+      "file": "juan_101",
+      "chars": 19747,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷102",
+      "file": "juan_102",
+      "chars": 20381,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷103",
+      "file": "juan_103",
+      "chars": 11563,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷104",
+      "file": "juan_104",
+      "chars": 14543,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷105",
+      "file": "juan_105",
+      "chars": 13416,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷106",
+      "file": "juan_106",
+      "chars": 16408,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷107",
+      "file": "juan_107",
+      "chars": 15814,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷108",
+      "file": "juan_108",
+      "chars": 8177,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷109",
+      "file": "juan_109",
+      "chars": 12318,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷110",
+      "file": "juan_110",
+      "chars": 13245,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷111",
+      "file": "juan_111",
+      "chars": 19893,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷112",
+      "file": "juan_112",
+      "chars": 20996,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷113",
+      "file": "juan_113",
+      "chars": 10807,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷114",
+      "file": "juan_114",
+      "chars": 9269,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷115",
+      "file": "juan_115",
+      "chars": 4095,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷116",
+      "file": "juan_116",
+      "chars": 10904,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷117",
+      "file": "juan_117",
+      "chars": 10482,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷118",
+      "file": "juan_118",
+      "chars": 10829,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷119",
+      "file": "juan_119",
+      "chars": 8889,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷120",
+      "file": "juan_120",
+      "chars": 6719,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷121",
+      "file": "juan_121",
+      "chars": 6884,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷122",
+      "file": "juan_122",
+      "chars": 3288,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷123",
+      "file": "juan_123",
+      "chars": 10453,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷124",
+      "file": "juan_124",
+      "chars": 6301,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷125",
+      "file": "juan_125",
+      "chars": 8586,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷126",
+      "file": "juan_126",
+      "chars": 13699,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷127",
+      "file": "juan_127",
+      "chars": 3172,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷128",
+      "file": "juan_128",
+      "chars": 8351,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷129",
+      "file": "juan_129",
+      "chars": 8931,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷130",
+      "file": "juan_130",
+      "chars": 11201,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷131",
+      "file": "juan_131",
+      "chars": 8217,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷132",
+      "file": "juan_132",
+      "chars": 6201,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷133",
+      "file": "juan_133",
+      "chars": 10750,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷134",
+      "file": "juan_134",
+      "chars": 7067,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷135",
+      "file": "juan_135",
+      "chars": 5344,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷136",
+      "file": "juan_136",
+      "chars": 7093,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷137",
+      "file": "juan_137",
+      "chars": 9613,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷138",
+      "file": "juan_138",
+      "chars": 7806,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷139",
+      "file": "juan_139",
+      "chars": 5778,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷140",
+      "file": "juan_140",
+      "chars": 4587,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷141",
+      "file": "juan_141",
+      "chars": 7569,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷142",
+      "file": "juan_142",
+      "chars": 5859,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷143",
+      "file": "juan_143",
+      "chars": 8105,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷144",
+      "file": "juan_144",
+      "chars": 5311,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷145",
+      "file": "juan_145",
+      "chars": 9018,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷146",
+      "file": "juan_146",
+      "chars": 6084,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷147",
+      "file": "juan_147",
+      "chars": 7435,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷148",
+      "file": "juan_148",
+      "chars": 7595,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷149",
+      "file": "juan_149",
+      "chars": 4713,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷150",
+      "file": "juan_150",
+      "chars": 6496,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷151",
+      "file": "juan_151",
+      "chars": 5905,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷152",
+      "file": "juan_152",
+      "chars": 6368,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷153",
+      "file": "juan_153",
+      "chars": 7703,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷154",
+      "file": "juan_154",
+      "chars": 11615,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷155",
+      "file": "juan_155",
+      "chars": 9825,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷156",
+      "file": "juan_156",
+      "chars": 6799,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷157",
+      "file": "juan_157",
+      "chars": 9030,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷158",
+      "file": "juan_158",
+      "chars": 8119,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷159",
+      "file": "juan_159",
+      "chars": 10843,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷160",
+      "file": "juan_160",
+      "chars": 7402,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷161",
+      "file": "juan_161",
+      "chars": 10179,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷162",
+      "file": "juan_162",
+      "chars": 11116,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷163",
+      "file": "juan_163",
+      "chars": 5906,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷164",
+      "file": "juan_164",
+      "chars": 12751,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷165",
+      "file": "juan_165",
+      "chars": 6476,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷166",
+      "file": "juan_166",
+      "chars": 8993,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷167",
+      "file": "juan_167",
+      "chars": 5107,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷168",
+      "file": "juan_168",
+      "chars": 9210,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷169",
+      "file": "juan_169",
+      "chars": 4576,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷170",
+      "file": "juan_170",
+      "chars": 5339,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷171",
+      "file": "juan_171",
+      "chars": 11307,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷172",
+      "file": "juan_172",
+      "chars": 12508,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷173",
+      "file": "juan_173",
+      "chars": 11165,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷174",
+      "file": "juan_174",
+      "chars": 10363,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷175",
+      "file": "juan_175",
+      "chars": 7443,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷176",
+      "file": "juan_176",
+      "chars": 11815,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷177",
+      "file": "juan_177",
+      "chars": 13059,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷178",
+      "file": "juan_178",
+      "chars": 10048,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷179",
+      "file": "juan_179",
+      "chars": 7850,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷180",
+      "file": "juan_180",
+      "chars": 15071,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷181",
+      "file": "juan_181",
+      "chars": 12079,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷182",
+      "file": "juan_182",
+      "chars": 9986,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷183",
+      "file": "juan_183",
+      "chars": 9953,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷184",
+      "file": "juan_184",
+      "chars": 8551,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷185",
+      "file": "juan_185",
+      "chars": 9108,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷186",
+      "file": "juan_186",
+      "chars": 15776,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷187",
+      "file": "juan_187",
+      "chars": 11417,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷188",
+      "file": "juan_188",
+      "chars": 16129,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷189",
+      "file": "juan_189",
+      "chars": 10433,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷190",
+      "file": "juan_190",
+      "chars": 10551,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷191",
+      "file": "juan_191",
+      "chars": 13202,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷192",
+      "file": "juan_192",
+      "chars": 11704,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷193",
+      "file": "juan_193",
+      "chars": 10680,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷194",
+      "file": "juan_194",
+      "chars": 13066,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷195",
+      "file": "juan_195",
+      "chars": 6254,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷196",
+      "file": "juan_196",
+      "chars": 14324,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷197",
+      "file": "juan_197",
+      "chars": 11719,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷198",
+      "file": "juan_198",
+      "chars": 14269,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷199",
+      "file": "juan_199",
+      "chars": 9867,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷200",
+      "file": "juan_200",
+      "chars": 12483,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷201",
+      "file": "juan_201",
+      "chars": 7842,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷202",
+      "file": "juan_202",
+      "chars": 12275,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷203",
+      "file": "juan_203",
+      "chars": 12088,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷204",
+      "file": "juan_204",
+      "chars": 11736,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷205",
+      "file": "juan_205",
+      "chars": 11142,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷206",
+      "file": "juan_206",
+      "chars": 14817,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷207",
+      "file": "juan_207",
+      "chars": 10480,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷208",
+      "file": "juan_208",
+      "chars": 13171,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷209",
+      "file": "juan_209",
+      "chars": 15237,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷210",
+      "file": "juan_210",
+      "chars": 12291,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷211",
+      "file": "juan_211",
+      "chars": 11626,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷212",
+      "file": "juan_212",
+      "chars": 13838,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷213",
+      "file": "juan_213",
+      "chars": 12394,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷214",
+      "file": "juan_214",
+      "chars": 8638,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷215",
+      "file": "juan_215",
+      "chars": 8424,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷216",
+      "file": "juan_216",
+      "chars": 14292,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷217",
+      "file": "juan_217",
+      "chars": 8672,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷218",
+      "file": "juan_218",
+      "chars": 10885,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷219",
+      "file": "juan_219",
+      "chars": 6606,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷220",
+      "file": "juan_220",
+      "chars": 12580,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷221",
+      "file": "juan_221",
+      "chars": 9308,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷222",
+      "file": "juan_222",
+      "chars": 15027,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷223",
+      "file": "juan_223",
+      "chars": 11579,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷224",
+      "file": "juan_224",
+      "chars": 11549,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷225",
+      "file": "juan_225",
+      "chars": 7198,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷226",
+      "file": "juan_226",
+      "chars": 10058,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷227",
+      "file": "juan_227",
+      "chars": 10799,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷228",
+      "file": "juan_228",
+      "chars": 6114,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷229",
+      "file": "juan_229",
+      "chars": 9382,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷230",
+      "file": "juan_230",
+      "chars": 9022,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷231",
+      "file": "juan_231",
+      "chars": 11807,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷232",
+      "file": "juan_232",
+      "chars": 6485,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷233",
+      "file": "juan_233",
+      "chars": 9705,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷234",
+      "file": "juan_234",
+      "chars": 11546,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷235",
+      "file": "juan_235",
+      "chars": 10816,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷236",
+      "file": "juan_236",
+      "chars": 11653,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷237",
+      "file": "juan_237",
+      "chars": 6671,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷238",
+      "file": "juan_238",
+      "chars": 10444,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷239",
+      "file": "juan_239",
+      "chars": 12528,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷240",
+      "file": "juan_240",
+      "chars": 12849,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷241",
+      "file": "juan_241",
+      "chars": 9585,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷242",
+      "file": "juan_242",
+      "chars": 8164,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷243",
+      "file": "juan_243",
+      "chars": 10221,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷244",
+      "file": "juan_244",
+      "chars": 15135,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷245",
+      "file": "juan_245",
+      "chars": 10675,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷246",
+      "file": "juan_246",
+      "chars": 7490,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷247",
+      "file": "juan_247",
+      "chars": 13306,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷248",
+      "file": "juan_248",
+      "chars": 9817,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷249",
+      "file": "juan_249",
+      "chars": 11938,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷250",
+      "file": "juan_250",
+      "chars": 6891,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷251",
+      "file": "juan_251",
+      "chars": 14085,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷252",
+      "file": "juan_252",
+      "chars": 8530,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷253",
+      "file": "juan_253",
+      "chars": 11021,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷254",
+      "file": "juan_254",
+      "chars": 8763,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷255",
+      "file": "juan_255",
+      "chars": 15638,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷256",
+      "file": "juan_256",
+      "chars": 5739,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷257",
+      "file": "juan_257",
+      "chars": 12887,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷258",
+      "file": "juan_258",
+      "chars": 18984,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷259",
+      "file": "juan_259",
+      "chars": 20696,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷260",
+      "file": "juan_260",
+      "chars": 15651,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷261",
+      "file": "juan_261",
+      "chars": 7164,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷262",
+      "file": "juan_262",
+      "chars": 9315,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷263",
+      "file": "juan_263",
+      "chars": 8691,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷264",
+      "file": "juan_264",
+      "chars": 7665,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷265",
+      "file": "juan_265",
+      "chars": 10648,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷266",
+      "file": "juan_266",
+      "chars": 9417,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷267",
+      "file": "juan_267",
+      "chars": 6633,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷268",
+      "file": "juan_268",
+      "chars": 5560,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷269",
+      "file": "juan_269",
+      "chars": 12680,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷270",
+      "file": "juan_270",
+      "chars": 8474,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷271",
+      "file": "juan_271",
+      "chars": 9329,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷272",
+      "file": "juan_272",
+      "chars": 5924,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷273",
+      "file": "juan_273",
+      "chars": 12794,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷274",
+      "file": "juan_274",
+      "chars": 10103,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷275",
+      "file": "juan_275",
+      "chars": 8926,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷276",
+      "file": "juan_276",
+      "chars": 12934,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷277",
+      "file": "juan_277",
+      "chars": 12449,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷278",
+      "file": "juan_278",
+      "chars": 12549,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷279",
+      "file": "juan_279",
+      "chars": 14078,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷280",
+      "file": "juan_280",
+      "chars": 7245,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷281",
+      "file": "juan_281",
+      "chars": 15006,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷282",
+      "file": "juan_282",
+      "chars": 18114,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷283",
+      "file": "juan_283",
+      "chars": 15240,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷284",
+      "file": "juan_284",
+      "chars": 4638,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷285",
+      "file": "juan_285",
+      "chars": 12989,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷286",
+      "file": "juan_286",
+      "chars": 11702,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷287",
+      "file": "juan_287",
+      "chars": 10780,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷288",
+      "file": "juan_288",
+      "chars": 9834,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷289",
+      "file": "juan_289",
+      "chars": 12513,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷290",
+      "file": "juan_290",
+      "chars": 7775,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷291",
+      "file": "juan_291",
+      "chars": 11024,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷292",
+      "file": "juan_292",
+      "chars": 10092,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷293",
+      "file": "juan_293",
+      "chars": 9362,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷294",
+      "file": "juan_294",
+      "chars": 12534,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷295",
+      "file": "juan_295",
+      "chars": 9241,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷296",
+      "file": "juan_296",
+      "chars": 10074,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷297",
+      "file": "juan_297",
+      "chars": 10543,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷298",
+      "file": "juan_298",
+      "chars": 3945,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷299",
+      "file": "juan_299",
+      "chars": 11729,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷300",
+      "file": "juan_300",
+      "chars": 12282,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷301",
+      "file": "juan_301",
+      "chars": 10602,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷302",
+      "file": "juan_302",
+      "chars": 9803,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷303",
+      "file": "juan_303",
+      "chars": 10718,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷304",
+      "file": "juan_304",
+      "chars": 15341,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷305",
+      "file": "juan_305",
+      "chars": 16496,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷306",
+      "file": "juan_306",
+      "chars": 20509,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷307",
+      "file": "juan_307",
+      "chars": 14887,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷308",
+      "file": "juan_308",
+      "chars": 21706,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷309",
+      "file": "juan_309",
+      "chars": 16462,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷310",
+      "file": "juan_310",
+      "chars": 9485,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷311",
+      "file": "juan_311",
+      "chars": 17835,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷312",
+      "file": "juan_312",
+      "chars": 11389,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷313",
+      "file": "juan_313",
+      "chars": 11502,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷314",
+      "file": "juan_314",
+      "chars": 16512,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷315",
+      "file": "juan_315",
+      "chars": 17021,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷316",
+      "file": "juan_316",
+      "chars": 15483,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷317",
+      "file": "juan_317",
+      "chars": 12869,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷318",
+      "file": "juan_318",
+      "chars": 12849,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷319",
+      "file": "juan_319",
+      "chars": 9675,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷320",
+      "file": "juan_320",
+      "chars": 15309,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷321",
+      "file": "juan_321",
+      "chars": 15766,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷322",
+      "file": "juan_322",
+      "chars": 8476,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷323",
+      "file": "juan_323",
+      "chars": 10146,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷324",
+      "file": "juan_324",
+      "chars": 13414,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷325",
+      "file": "juan_325",
+      "chars": 13026,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷326",
+      "file": "juan_326",
+      "chars": 9732,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷327",
+      "file": "juan_327",
+      "chars": 16607,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷328",
+      "file": "juan_328",
+      "chars": 6534,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷329",
+      "file": "juan_329",
+      "chars": 13381,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷330",
+      "file": "juan_330",
+      "chars": 14835,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷331",
+      "file": "juan_331",
+      "chars": 11331,
+      "status": "cached"
+    },
+    {
+      "title": "明史/卷332",
+      "file": "juan_332",
+      "chars": 14071,
+      "status": "cached"
+    }
+  ],
+  "available_volumes": 332,
+  "recleaned_at": "2026-11-24"
+}

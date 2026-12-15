@@ -1,0 +1,569 @@
+{
+  "key": "guoque",
+  "title": "國榷",
+  "description": "《国榷》104卷，明末清初谈迁编年体明史；维基文库标记为未完成，缺卷需另查。",
+  "source_url": "https://zh.wikisource.org/wiki/%E5%9C%8B%E6%A6%B7",
+  "retrieved_at": "2026-11-24T16:31:38+08:00",
+  "license": "原文属公版；维基文库转录文本按其站点许可（CC BY-SA 4.0 / GFDL）使用",
+  "volumes": 108,
+  "missing": 95,
+  "chars": 247561,
+  "sha256": "8f60c5f5744626209ed3b083776ca840360b472395774061968669855463c53c",
+  "files": [
+    {
+      "title": "國榷/卷首之一",
+      "file": "volume_001",
+      "chars": 3803,
+      "status": "cached"
+    },
+    {
+      "title": "國榷/卷首之二",
+      "file": "volume_002",
+      "chars": 85,
+      "status": "cached"
+    },
+    {
+      "title": "國榷/卷首之三",
+      "file": "volume_003",
+      "chars": 18,
+      "status": "cached"
+    },
+    {
+      "title": "國榷/卷首之四",
+      "file": "volume_004",
+      "chars": 9,
+      "status": "cached"
+    },
+    {
+      "title": "國榷/卷一",
+      "file": "volume_005",
+      "chars": 33262,
+      "status": "cached"
+    },
+    {
+      "title": "國榷/卷二",
+      "file": "volume_006",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三",
+      "file": "volume_007",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四",
+      "file": "volume_008",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五",
+      "file": "volume_009",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六",
+      "file": "volume_010",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七",
+      "file": "volume_011",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷八",
+      "file": "volume_012",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷九",
+      "file": "volume_013",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷十",
+      "file": "volume_014",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷十一",
+      "file": "volume_015",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷十二",
+      "file": "volume_016",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷十三",
+      "file": "volume_017",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷十四",
+      "file": "volume_018",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷十五",
+      "file": "volume_019",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷十六",
+      "file": "volume_020",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷十七",
+      "file": "volume_021",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷十八",
+      "file": "volume_022",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷十九",
+      "file": "volume_023",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷二十",
+      "file": "volume_024",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷二十一",
+      "file": "volume_025",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷二十二",
+      "file": "volume_026",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷二十三",
+      "file": "volume_027",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷二十四",
+      "file": "volume_028",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷二十五",
+      "file": "volume_029",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷二十六",
+      "file": "volume_030",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷二十七",
+      "file": "volume_031",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷二十八",
+      "file": "volume_032",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷二十九",
+      "file": "volume_033",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三十",
+      "file": "volume_034",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三十一",
+      "file": "volume_035",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三十二",
+      "file": "volume_036",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三十三",
+      "file": "volume_037",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三十四",
+      "file": "volume_038",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三十五",
+      "file": "volume_039",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三十六",
+      "file": "volume_040",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三十七",
+      "file": "volume_041",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三十八",
+      "file": "volume_042",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷三十九",
+      "file": "volume_043",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四十",
+      "file": "volume_044",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四十一",
+      "file": "volume_045",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四十二",
+      "file": "volume_046",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四十三",
+      "file": "volume_047",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四十四",
+      "file": "volume_048",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四十五",
+      "file": "volume_049",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四十六",
+      "file": "volume_050",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四十七",
+      "file": "volume_051",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四十八",
+      "file": "volume_052",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷四十九",
+      "file": "volume_053",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五十",
+      "file": "volume_054",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五十一",
+      "file": "volume_055",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五十二",
+      "file": "volume_056",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五十三",
+      "file": "volume_057",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五十四",
+      "file": "volume_058",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五十五",
+      "file": "volume_059",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五十六",
+      "file": "volume_060",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五十七",
+      "file": "volume_061",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五十八",
+      "file": "volume_062",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷五十九",
+      "file": "volume_063",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六十",
+      "file": "volume_064",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六十一",
+      "file": "volume_065",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六十二",
+      "file": "volume_066",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六十三",
+      "file": "volume_067",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六十四",
+      "file": "volume_068",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六十五",
+      "file": "volume_069",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六十六",
+      "file": "volume_070",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六十七",
+      "file": "volume_071",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六十八",
+      "file": "volume_072",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷六十九",
+      "file": "volume_073",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七十",
+      "file": "volume_074",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七十一",
+      "file": "volume_075",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七十二",
+      "file": "volume_076",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七十三",
+      "file": "volume_077",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七十四",
+      "file": "volume_078",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七十五",
+      "file": "volume_079",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七十六",
+      "file": "volume_080",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七十七",
+      "file": "volume_081",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七十八",
+      "file": "volume_082",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷七十九",
+      "file": "volume_083",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷八十",
+      "file": "volume_084",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷八十一",
+      "file": "volume_085",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷八十二",
+      "file": "volume_086",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷八十三",
+      "file": "volume_087",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷八十四",
+      "file": "volume_088",
+      "chars": 27893,
+      "status": "downloaded"
+    },
+    {
+      "title": "國榷/卷八十五",
+      "file": "volume_089",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷八十六",
+      "file": "volume_090",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷八十七",
+      "file": "volume_091",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷八十八",
+      "file": "volume_092",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷八十九",
+      "file": "volume_093",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷九十",
+      "file": "volume_094",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷九十一",
+      "file": "volume_095",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷九十二",
+      "file": "volume_096",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷九十三",
+      "file": "volume_097",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷九十四",
+      "file": "volume_098",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷九十五",
+      "file": "volume_099",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷九十六",
+      "file": "volume_100",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷九十七",
+      "file": "volume_101",
+      "status": "missing"
+    },
+    {
+      "title": "國榷/卷九十八",
+      "file": "volume_102",
+      "chars": 27035,
+      "status": "downloaded"
+    },
+    {
+      "title": "國榷/卷九十九",
+      "file": "volume_103",
+      "chars": 34296,
+      "status": "downloaded"
+    },
+    {
+      "title": "國榷/卷一百",
+      "file": "volume_104",
+      "chars": 38871,
+      "status": "downloaded"
+    },
+    {
+      "title": "國榷/卷一百一",
+      "file": "volume_105",
+      "chars": 32464,
+      "status": "downloaded"
+    },
+    {
+      "title": "國榷/卷一百二",
+      "file": "volume_106",
+      "chars": 22336,
+      "status": "downloaded"
+    },
+    {
+      "title": "國榷/卷一百三",
+      "file": "volume_107",
+      "chars": 736,
+      "status": "downloaded"
+    },
+    {
+      "title": "國榷/卷一百四",
+      "file": "volume_108",
+      "chars": 26415,
+      "status": "downloaded"
+    }
+  ],
+  "available_volumes": 13,
+  "recleaned_at": "2026-11-24"
+}

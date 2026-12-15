@@ -1,0 +1,22 @@
+{
+  "key": "huangmingzuxun",
+  "title": "皇明祖訓",
+  "description": "《皇明祖训》朱元璋撰，明代宗室与家法国策的根本文献。",
+  "source_url": "https://zh.wikisource.org/wiki/皇明祖訓",
+  "retrieved_at": "2026-11-24T16:32:14+08:00",
+  "license": "原文属公版；维基文库转录文本按其站点许可（CC BY-SA 4.0 / GFDL）使用",
+  "volumes": 1,
+  "missing": 0,
+  "chars": 13033,
+  "sha256": "2d1bf3cf5fde30bdb33c3d1135bdf0e95653e04c769ddd9985783e530763edd3",
+  "files": [
+    {
+      "title": "皇明祖訓",
+      "file": "ALL.txt",
+      "chars": 13709,
+      "status": "downloaded"
+    }
+  ],
+  "available_volumes": 1,
+  "recleaned_at": "2026-11-24"
+}

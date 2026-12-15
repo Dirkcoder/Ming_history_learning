@@ -1,0 +1,13 @@
+{
+  "project": "明史·十六帝",
+  "description": "第一版图像资料。portraits 目录已有 16 位皇帝候选像；古画/文物待补。",
+  "portraits": "portraits/portraits.json",
+  "paintings": [],
+  "artifacts": [],
+  "rules": [
+    "只用 Public Domain 或明确 CC 许可的图片",
+    "CC 图片必须署名并按许可共享",
+    "review 状态的帝王像必须在页面标注来源性质",
+    "未核实许可的图片不得进入最终 HTML"
+  ]
+}

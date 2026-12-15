@@ -1,0 +1,390 @@
+{
+  "portraits": {
+    "hongwu": {
+      "source": "Historical_Materials/03_images/portraits/hongwu.jpg",
+      "file": "assets/img/portraits/hongwu.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        2084
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 714153,
+      "bytes": 109805
+    },
+    "jianwen": {
+      "source": "Historical_Materials/03_images/portraits/jianwen.jpg",
+      "file": "assets/img/portraits/jianwen.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        292,
+        352
+      ],
+      "size": [
+        282,
+        352
+      ],
+      "origBytes": 47679,
+      "bytes": 13828
+    },
+    "yongle": {
+      "source": "Historical_Materials/03_images/portraits/yongle.jpg",
+      "file": "assets/img/portraits/yongle.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1858
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 671830,
+      "bytes": 125129
+    },
+    "hongxi": {
+      "source": "Historical_Materials/03_images/portraits/hongxi.jpg",
+      "file": "assets/img/portraits/hongxi.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1834
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 647219,
+      "bytes": 132643
+    },
+    "xuande": {
+      "source": "Historical_Materials/03_images/portraits/xuande.jpg",
+      "file": "assets/img/portraits/xuande.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1612
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 682233,
+      "bytes": 158131
+    },
+    "yingzong": {
+      "source": "Historical_Materials/03_images/portraits/yingzong.jpg",
+      "file": "assets/img/portraits/yingzong.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1709
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 740716,
+      "bytes": 162494
+    },
+    "jingtai": {
+      "source": "Historical_Materials/03_images/portraits/jingtai.jpg",
+      "file": "assets/img/portraits/jingtai.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        182,
+        250
+      ],
+      "size": [
+        182,
+        228
+      ],
+      "origBytes": 8962,
+      "bytes": 8956
+    },
+    "chenghua": {
+      "source": "Historical_Materials/03_images/portraits/chenghua.jpg",
+      "file": "assets/img/portraits/chenghua.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1675
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 814029,
+      "bytes": 187529
+    },
+    "hongzhi": {
+      "source": "Historical_Materials/03_images/portraits/hongzhi.jpg",
+      "file": "assets/img/portraits/hongzhi.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1721
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 824205,
+      "bytes": 184565
+    },
+    "zhengde": {
+      "source": "Historical_Materials/03_images/portraits/zhengde.jpg",
+      "file": "assets/img/portraits/zhengde.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1798
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 841211,
+      "bytes": 174392
+    },
+    "jiajing": {
+      "source": "Historical_Materials/03_images/portraits/jiajing.jpg",
+      "file": "assets/img/portraits/jiajing.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1725
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 872165,
+      "bytes": 201860
+    },
+    "longqing": {
+      "source": "Historical_Materials/03_images/portraits/longqing.jpg",
+      "file": "assets/img/portraits/longqing.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1705
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 998562,
+      "bytes": 234016
+    },
+    "wanli": {
+      "source": "Historical_Materials/03_images/portraits/wanli.jpg",
+      "file": "assets/img/portraits/wanli.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1845
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 746438,
+      "bytes": 146073
+    },
+    "taichang": {
+      "source": "Historical_Materials/03_images/portraits/taichang.jpg",
+      "file": "assets/img/portraits/taichang.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1967
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 694086,
+      "bytes": 126508
+    },
+    "tianqi": {
+      "source": "Historical_Materials/03_images/portraits/tianqi.jpg",
+      "file": "assets/img/portraits/tianqi.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1280,
+        1652
+      ],
+      "size": [
+        760,
+        950
+      ],
+      "origBytes": 947811,
+      "bytes": 231594
+    },
+    "chongzhen": {
+      "source": "Historical_Materials/03_images/portraits/chongzhen.jpg",
+      "file": "assets/img/portraits/chongzhen.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        601,
+        665
+      ],
+      "size": [
+        532,
+        665
+      ],
+      "origBytes": 105717,
+      "bytes": 58113
+    }
+  },
+  "maps": {
+    "map-daming-hunyi": {
+      "source": "Historical_Materials/04_maps/da-ming-hun-yi-tu.jpg",
+      "file": "assets/img/maps/map-daming-hunyi.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        895,
+        786
+      ],
+      "size": [
+        895,
+        786
+      ],
+      "origBytes": 505219,
+      "bytes": 266680
+    },
+    "map-kunyu": {
+      "source": "Historical_Materials/04_maps/kunyu-wanguo-quantu.jpg",
+      "file": "assets/img/maps/map-kunyu.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        3840,
+        1724
+      ],
+      "size": [
+        2200,
+        988
+      ],
+      "origBytes": 2855480,
+      "bytes": 679078
+    },
+    "map-beijing-yongle": {
+      "source": "Historical_Materials/04_maps/beijing-yongle-1419.jpg",
+      "file": "assets/img/maps/map-beijing-yongle.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        1500,
+        1830
+      ],
+      "size": [
+        1500,
+        1830
+      ],
+      "origBytes": 1207310,
+      "bytes": 448245
+    },
+    "map-hongwu-border": {
+      "source": "Historical_Materials/04_maps/schematic-hongwu-border.svg",
+      "file": "assets/img/maps/schematic-hongwu-border.svg",
+      "mime": "image/svg+xml",
+      "origBytes": 61162,
+      "bytes": 61162
+    },
+    "map-yongle-capital": {
+      "source": "Historical_Materials/04_maps/schematic-yongle-capital.svg",
+      "file": "assets/img/maps/schematic-yongle-capital.svg",
+      "mime": "image/svg+xml",
+      "origBytes": 59882,
+      "bytes": 59882
+    },
+    "map-jiubian": {
+      "source": "Historical_Materials/04_maps/schematic-jiubian.svg",
+      "file": "assets/img/maps/schematic-jiubian.svg",
+      "mime": "image/svg+xml",
+      "origBytes": 54133,
+      "bytes": 54133
+    },
+    "map-liangjing": {
+      "source": "Historical_Materials/04_maps/schematic-liangjing.svg",
+      "file": "assets/img/maps/schematic-liangjing.svg",
+      "mime": "image/svg+xml",
+      "origBytes": 55596,
+      "bytes": 55596
+    },
+    "map-wokou": {
+      "source": "Historical_Materials/04_maps/schematic-wokou.svg",
+      "file": "assets/img/maps/schematic-wokou.svg",
+      "mime": "image/svg+xml",
+      "origBytes": 55641,
+      "bytes": 55641
+    },
+    "map-late-ming": {
+      "source": "Historical_Materials/04_maps/schematic-late-ming.svg",
+      "file": "assets/img/maps/schematic-late-ming.svg",
+      "mime": "image/svg+xml",
+      "origBytes": 55682,
+      "bytes": 55682
+    }
+  },
+  "paintings": {
+    "painting-chujing": {
+      "source": "Historical_Materials/03_images/paintings/chujing-tu.jpg",
+      "file": "assets/img/paintings/painting-chujing.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        3840,
+        134
+      ],
+      "size": [
+        2400,
+        84
+      ],
+      "origBytes": 269165,
+      "bytes": 74922
+    },
+    "painting-nandu": {
+      "source": "Historical_Materials/03_images/paintings/nandu-fanhui.jpg",
+      "file": "assets/img/paintings/painting-nandu.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        3840,
+        485
+      ],
+      "size": [
+        2400,
+        303
+      ],
+      "origBytes": 695349,
+      "bytes": 179926
+    },
+    "painting-kangwo": {
+      "source": "Historical_Materials/03_images/paintings/kangwo-tujuan.jpg",
+      "file": "assets/img/paintings/painting-kangwo.jpg",
+      "mime": "image/jpeg",
+      "origSize": [
+        2200,
+        843
+      ],
+      "size": [
+        2200,
+        843
+      ],
+      "origBytes": 408834,
+      "bytes": 426856
+    }
+  },
+  "summary": {
+    "origBytes": 16640469,
+    "bytes": 4673439,
+    "origMB": 15.87,
+    "outMB": 4.46,
+    "ratio": 0.281,
+    "portraitCount": 16,
+    "mapCount": 9,
+    "paintingCount": 3
+  }
+}

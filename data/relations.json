@@ -1,0 +1,4325 @@
+[
+  {
+    "id": "rel-cao-jixiang-xu-youzhen",
+    "from": "cao-jixiang",
+    "to": "xu-youzhen",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "曹吉祥与徐有贞同为夺门谋主，事成后一居司礼监、一入内阁，后因权力分配不均渐生嫌隙。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-chenghua-cheng-xin",
+    "from": "chenghua",
+    "to": "cheng-xin",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宪宗命程信提督山都掌军务，玺书嘉劳，首功仍被言官追劾。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-172",
+      "mingshi-013"
+    ]
+  },
+  {
+    "id": "rel-chenghua-han-yong",
+    "from": "chenghua",
+    "to": "han-yong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宪宗用韩雍破大藤峡并提督两广，九年仍因劾奏令其致仕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-178",
+      "mingshi-013"
+    ]
+  },
+  {
+    "id": "rel-chenghua-huai-en",
+    "from": "chenghua",
+    "to": "huai-en",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宪宗以怀恩掌司礼监；争易储时不悦，把他斥居凤阳。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-chenghua-huai-en-wan-guifei",
+    "from": "huai-en",
+    "to": "wan-guifei",
+    "type": "其他",
+    "direction": "undirected",
+    "note": "万贵妃欲易太子，怀恩固争，因而被宪宗斥居凤阳。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304",
+      "mingshi-113"
+    ]
+  },
+  {
+    "id": "rel-chenghua-huai-en-wang-zhi-eunuch",
+    "from": "huai-en",
+    "to": "wang-zhi-eunuch",
+    "type": "其他",
+    "direction": "undirected",
+    "note": "怀恩奉旨数汪直之罪，西厂始罢；二人同在内廷而立场不合。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-chenghua-peng-shi",
+    "from": "chenghua",
+    "to": "peng-shi",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "即位初听从彭时并尊两宫；专宠之谏则答以内事自主。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-176",
+      "mingshi-113"
+    ]
+  },
+  {
+    "id": "rel-chenghua-peng-shi-shang-lu",
+    "from": "peng-shi",
+    "to": "shang-lu",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "二人同在内阁，慈懿合葬与满俊之议都曾一起主张。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-176"
+    ]
+  },
+  {
+    "id": "rel-chenghua-shang-lu",
+    "from": "chenghua",
+    "to": "shang-lu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "成化三年召商辂入阁，西厂复设后准其致仕，加少保。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-176",
+      "mingshi-014"
+    ]
+  },
+  {
+    "id": "rel-chenghua-shang-lu-wang-zhi-eunuch",
+    "from": "shang-lu",
+    "to": "wang-zhi-eunuch",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "商辂率阁臣条列汪直十一罪，请罢西厂，旋即致仕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-176",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-chenghua-wan-guifei",
+    "from": "chenghua",
+    "to": "wan-guifei",
+    "type": "其他",
+    "direction": "directed",
+    "note": "宪宗专宠万氏二十余年；她是贵妃，不是皇后，故不用夫妻之称。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-113"
+    ]
+  },
+  {
+    "id": "rel-chenghua-wan-guifei-wang-zhi-eunuch",
+    "from": "wan-guifei",
+    "to": "wang-zhi-eunuch",
+    "type": "其他",
+    "direction": "undirected",
+    "note": "汪直起初在万贵妃昭德宫办事，后以贡献结其欢心。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304",
+      "mingshi-113"
+    ]
+  },
+  {
+    "id": "rel-chenghua-wang-yue",
+    "from": "chenghua",
+    "to": "wang-yue",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宪宗用王越总督边务，封威宁伯；汪直败后夺其爵，谪安陆。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171",
+      "mingshi-014"
+    ]
+  },
+  {
+    "id": "rel-chenghua-wang-yue-wang-zhi-eunuch",
+    "from": "wang-yue",
+    "to": "wang-zhi-eunuch",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "王越结纳汪直，威宁海之役由汪直监军，事败后同被贬黜。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-chenghua-wang-zhi-eunuch",
+    "from": "chenghua",
+    "to": "wang-zhi-eunuch",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宪宗令汪直提督西厂、监军，十九年将其调南京并谪为奉御。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-014",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-chenghua-xiang-zhong",
+    "from": "chenghua",
+    "to": "xiang-zhong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宪宗用项忠平满俊、督荆襄，西厂之争中又将其罢为民。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-178",
+      "mingshi-014"
+    ]
+  },
+  {
+    "id": "rel-chenghua-xiang-zhong-shang-lu",
+    "from": "xiang-zhong",
+    "to": "shang-lu",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "西厂初设时二人先后上疏，促成一次罢厂。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-176",
+      "mingshi-178"
+    ]
+  },
+  {
+    "id": "rel-chenghua-xiang-zhong-wang-zhi-eunuch",
+    "from": "xiang-zhong",
+    "to": "wang-zhi-eunuch",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "项忠倡九卿劾汪直，西厂复设后被其党构陷，勒为民。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-178",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-chenghua-yu-qian",
+    "from": "chenghua",
+    "to": "yu-qian",
+    "type": "其他",
+    "direction": "directed",
+    "note": "成化二年八月谕祭于谦，复其子于冕官，为天顺冤死公开昭雪。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-013",
+      "mingshi-170"
+    ]
+  },
+  {
+    "id": "rel-chenghua-yuan-jie",
+    "from": "chenghua",
+    "to": "yuan-jie",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宪宗命原杰抚治荆襄流民，允设郧阳府，并升任南京兵部。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-159",
+      "mingshi-014"
+    ]
+  },
+  {
+    "id": "rel-chenghua-yuan-jie-xiang-zhong",
+    "from": "yuan-jie",
+    "to": "xiang-zhong",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "项忠先以兵驱剿荆襄流民，原杰随后附籍设郧阳府。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-178",
+      "mingshi-159"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-chenqiyu-lizicheng",
+    "from": "chen-qiyu",
+    "to": "li-zicheng",
+    "type": "敌对",
+    "direction": "directed",
+    "note": "陈奇瑜围李自成于车箱峡，受伪降后贼复叛。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-023"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-gao-lizicheng",
+    "from": "gao-yingxiang",
+    "to": "li-zicheng",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "本纪七年夏二人同被围于车箱峡。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-023"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-hong-chengchou",
+    "from": "chongzhen",
+    "to": "hong-chengchou",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "崇祯帝倚洪承畴镇压农民军、督师辽东；松锦之战后洪承畴降清。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-024"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-hong-wusangui",
+    "from": "hong-chengchou",
+    "to": "wu-sangui",
+    "type": "同僚",
+    "direction": "directed",
+    "note": "洪承畴驻松山，吴三桂自松山遁，诸军夜溃。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-024"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-li-zicheng",
+    "from": "chongzhen",
+    "to": "li-zicheng",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "崇祯帝与李自成大顺军长期敌对；1644年李自成攻入北京，崇祯自缢。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-024",
+      "mingshi-309"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-lu-xiangsheng",
+    "from": "chongzhen",
+    "to": "lu-xiangsheng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "崇祯帝命卢象升督师抗清，但杨嗣昌、高起潜掣肘，卢象升孤军战死。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-274"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-mao-wenlong",
+    "from": "chongzhen",
+    "to": "mao-wenlong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "毛文龙是崇祯初年东江总兵，1629年被袁崇焕擅杀。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-259"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-sun-chengzong",
+    "from": "chongzhen",
+    "to": "sun-chengzong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "孙承宗是崇祯朝重臣，曾主持辽东防务；高阳城破后殉国。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-250"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-sun-chuanting",
+    "from": "chongzhen",
+    "to": "sun-chuanting",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "崇祯帝起用孙传庭镇压李自成，又因催战使其兵败潼关。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-262"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-sunchuanting-lizicheng",
+    "from": "sun-chuanting",
+    "to": "li-zicheng",
+    "type": "敌对",
+    "direction": "directed",
+    "note": "崇祯十六年孙传庭退保潼关，李自成陷关，传庭死。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-024"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-wang-chengen",
+    "from": "chongzhen",
+    "to": "wang-chengen",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "王承恩是崇祯帝信任的宦官，北京陷落时随崇祯自缢。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-305"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-wei-zhongxian",
+    "from": "chongzhen",
+    "to": "wei-zhongxian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "魏忠贤是天启朝权宦，崇祯帝即位后将其贬逐，魏忠贤自缢。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-305"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-wu-sangui",
+    "from": "chongzhen",
+    "to": "wu-sangui",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "吴三桂是崇祯朝山海关总兵；北京陷落后引清军入关。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-309"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-yang-sichang",
+    "from": "chongzhen",
+    "to": "yang-sichang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "崇祯帝倚杨嗣昌主持剿寇与议和；杨嗣昌的“十面张网”失败后忧惧而死。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-252"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-yuan-chonghuan",
+    "from": "chongzhen",
+    "to": "yuan-chonghuan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "崇祯帝任命袁崇焕督师蓟辽，后因己巳之变与反间计将其下狱、磔死。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-259",
+      "mingshi-024"
+    ]
+  },
+  {
+    "id": "rel-chongzhen-zhang-xianzhong",
+    "from": "chongzhen",
+    "to": "zhang-xianzhong",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "张献忠是崇祯朝农民军领袖，与明军长期作战。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-309"
+    ]
+  },
+  {
+    "id": "rel-cui-wei-zhongxian",
+    "from": "cui-chengxiu",
+    "to": "wei-zhongxian",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "叩头请为养子。颂疏与宁锦冒功都写在阉党传。密谋篡位只是或言。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306"
+    ]
+  },
+  {
+    "id": "rel-empress-li-zhang-juzheng",
+    "from": "empress-li",
+    "to": "zhang-juzheng",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "李太后信任张居正，把朝政大权交给他，是其改革的重要支持者。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-114",
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-empress-zhang-yang-shiqi",
+    "from": "empress-zhang",
+    "to": "yang-shiqi",
+    "type": "君臣",
+    "direction": "undirected",
+    "note": "张太后在宣德、正统初倚重杨士奇等老臣，杨士奇亦以顾命之臣自处，共同维持朝局。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-113",
+      "mingshi-148"
+    ]
+  },
+  {
+    "id": "rel-fang-xiaoru-qi-tai",
+    "from": "fang-xiaoru",
+    "to": "qi-tai",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "方孝孺掌文翰与制度，齐泰主兵事与削藩，同为建文朝核心文臣，靖难后同列壬午殉难。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-141"
+    ]
+  },
+  {
+    "id": "rel-fang-xiaoru-tie-xuan",
+    "from": "fang-xiaoru",
+    "to": "tie-xuan",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "方孝孺居朝中主文翰，铁铉在山东主战守，同为建文死事之臣；南京城破后先后殉难。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-141",
+      "mingshi-142"
+    ]
+  },
+  {
+    "id": "rel-gu-wei-guangwei",
+    "from": "gu-bingqian",
+    "to": "wei-guangwei",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "三年同时入阁，同附魏忠贤。广微先罢。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306"
+    ]
+  },
+  {
+    "id": "rel-gu-yang-lian",
+    "from": "gu-bingqian",
+    "to": "yang-lian",
+    "type": "政敌",
+    "direction": "directed",
+    "note": "顾秉谦调旨杀杨涟。周顺昌下狱时他又请付法司。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306"
+    ]
+  },
+  {
+    "id": "rel-gu-zuo-kuang-zhong",
+    "from": "gu-zuo",
+    "to": "kuang-zhong",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "二人同以廉能见称于宣德朝：顾佐掌都察院整肃台纲，况钟守苏州整顿赋役，然无直接共事记载。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-158",
+      "mingshi-161"
+    ]
+  },
+  {
+    "id": "rel-gu-zuo-wang-ji",
+    "from": "gu-zuo",
+    "to": "wang-ji",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "宣德初王骥以兵部右侍郎代顾佐署都察院，二人先后掌台纲，顾佐以严毅、王骥以干练著称。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171",
+      "mingshi-158"
+    ]
+  },
+  {
+    "id": "rel-gu-zuo-zhang-ben",
+    "from": "gu-zuo",
+    "to": "zhang-ben",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "宣德三年宣宗北巡，命顾佐偕尚书张本等居守京师；二人一掌风纪、一掌兵部，同任留守。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-158",
+      "mingshi-157"
+    ]
+  },
+  {
+    "id": "rel-hong-yuan",
+    "from": "hong-taiji",
+    "to": "yuan-chonghuan",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "通使议和，又有宁锦之战。本纪不书太宗亲临宁远。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-259"
+    ]
+  },
+  {
+    "id": "rel-hongwu-chang-yuchun",
+    "from": "hongwu",
+    "to": "chang-yuchun",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "朱元璋用常遇春为先锋，常遇春早逝。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-125"
+    ]
+  },
+  {
+    "id": "rel-hongwu-empress-ma",
+    "from": "hongwu",
+    "to": "empress-ma",
+    "type": "夫妻",
+    "direction": "undirected",
+    "note": "马皇后是朱元璋结发妻，患难与共，常以仁厚谏阻严刑。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-113"
+    ]
+  },
+  {
+    "id": "rel-hongwu-hu-weiyong",
+    "from": "hongwu",
+    "to": "hu-weiyong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "胡惟庸由朱元璋提拔至左丞相，最终被以谋反罪诛杀；此案导致丞相制度被废。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-002",
+      "mingshi-308"
+    ]
+  },
+  {
+    "id": "rel-hongwu-lan-yu",
+    "from": "hongwu",
+    "to": "lan-yu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "朱元璋用蓝玉北伐蒙古，后以谋反罪将其诛杀。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-132"
+    ]
+  },
+  {
+    "id": "rel-hongwu-li-shanchang",
+    "from": "hongwu",
+    "to": "li-shanchang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "朱元璋倚李善长掌书记、后勤与行政，开国后任左丞相，封韩国公；晚年因胡惟庸案追论赐死。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-127"
+    ]
+  },
+  {
+    "id": "rel-hongwu-liu-ji",
+    "from": "hongwu",
+    "to": "liu-ji",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "朱元璋礼聘刘基为谋臣，刘基参与平定陈友谅、张士诚与开国制度建设；后因淮西集团排挤而退居。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-128"
+    ]
+  },
+  {
+    "id": "rel-hongwu-song-lian",
+    "from": "hongwu",
+    "to": "song-lian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "朱元璋用宋濂掌翰林、教太子，晚年因胡惟庸案将其流放。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-128-songlian"
+    ]
+  },
+  {
+    "id": "rel-hongwu-tang-he",
+    "from": "hongwu",
+    "to": "tang-he",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "汤和是朱元璋同乡和早期引路人，开国后主动交权归老，善终。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-126"
+    ]
+  },
+  {
+    "id": "rel-hongwu-wang-guangyang",
+    "from": "hongwu",
+    "to": "wang-guangyang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "朱元璋任汪广洋为右丞相，胡案后将其贬逐、赐死。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-127"
+    ]
+  },
+  {
+    "id": "rel-hongwu-xu-da",
+    "from": "hongwu",
+    "to": "xu-da",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "朱元璋倚徐达为北伐主帅，徐达谨慎善终。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-125"
+    ]
+  },
+  {
+    "id": "rel-hongwu-zhu-biao",
+    "from": "hongwu",
+    "to": "zhu-biao",
+    "type": "父子",
+    "direction": "directed",
+    "note": "朱元璋立朱标为太子，悉心培养；朱标早逝。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-115"
+    ]
+  },
+  {
+    "id": "rel-hongwu-zhu-di",
+    "from": "hongwu",
+    "to": "zhu-di",
+    "type": "父子",
+    "direction": "directed",
+    "note": "朱元璋封朱棣为燕王，命其守边；朱棣后来发动靖难。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-005"
+    ]
+  },
+  {
+    "id": "rel-hongwu-zhu-yunwen",
+    "from": "hongwu",
+    "to": "zhu-yunwen",
+    "type": "祖孙",
+    "direction": "directed",
+    "note": "朱元璋立朱允炆为皇太孙，死后传位给他。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004"
+    ]
+  },
+  {
+    "id": "rel-hongxi-empress-zhang",
+    "from": "hongxi",
+    "to": "empress-zhang",
+    "type": "夫妻",
+    "direction": "undirected",
+    "note": "张氏为仁宗皇后，靖难中佐守北平；仁宗即位后正位中宫，仁宗死后以太后身份稳定宣宗即位。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-113",
+      "mingshi-008"
+    ]
+  },
+  {
+    "id": "rel-hongxi-hu-ying",
+    "from": "hongxi",
+    "to": "hu-ying",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "胡濙长期在外寻访建文踪迹，仁宗即位后召还，任礼部侍郎，参与宽宥靖难株连与朝贡事务。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-169",
+      "mingshi-008"
+    ]
+  },
+  {
+    "id": "rel-hongxi-jian-yi",
+    "from": "hongxi",
+    "to": "jian-yi",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "蹇义自永乐朝辅佐太子监国，仁宗即位后加少师、掌吏部，是洪熙朝铨选与人事的核心。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-149",
+      "mingshi-008"
+    ]
+  },
+  {
+    "id": "rel-hongxi-jin-youzi",
+    "from": "hongxi",
+    "to": "jin-youzi",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "金幼孜以永乐旧臣入直内阁，仁宗即位后进礼部尚书兼大学士，参预机务与典礼。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148",
+      "mingshi-008"
+    ]
+  },
+  {
+    "id": "rel-hongxi-li-shi-mian",
+    "from": "hongxi",
+    "to": "li-shi-mian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "李时勉为翰林侍读，洪熙元年上疏触怒仁宗，被金瓜击伤下狱，是洪熙朝最著名的一次君臣冲突。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-163",
+      "mingshi-008"
+    ]
+  },
+  {
+    "id": "rel-hongxi-yang-pu",
+    "from": "hongxi",
+    "to": "yang-pu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "杨溥因东宫事系狱十年，仁宗即位后释出，擢翰林学士、掌弘文阁，是三杨中与洪熙朝关系最特殊者。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148",
+      "mingshi-008"
+    ]
+  },
+  {
+    "id": "rel-hongxi-yang-shiqi",
+    "from": "hongxi",
+    "to": "yang-shiqi",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "仁宗为太子时倚杨士奇辅导，即位后擢其为华盖殿大学士，赐银章许密疏，洪熙诏令多出其手。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148",
+      "mingshi-008"
+    ]
+  },
+  {
+    "id": "rel-hongxi-zhang-ying",
+    "from": "hongxi",
+    "to": "zhang-ying",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "张瑛为仁宗东宫旧臣，洪熙初擢礼部侍郎，参预文墨；其具体职任与生卒史载简略。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148"
+    ]
+  },
+  {
+    "id": "rel-hongxi-zhu-gaosui",
+    "from": "hongxi",
+    "to": "zhu-gaosui",
+    "type": "兄弟",
+    "direction": "undirected",
+    "note": "朱高燧为仁宗同母弟，永乐末卷入谋毒成祖之案，赖仁宗力救得免；洪熙朝以藩王就国。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-118",
+      "mingshi-008"
+    ]
+  },
+  {
+    "id": "rel-hongxi-zhu-gaoxu",
+    "from": "hongxi",
+    "to": "zhu-gaoxu",
+    "type": "兄弟",
+    "direction": "undirected",
+    "note": "朱高煦为仁宗同母弟，靖难有功而觊觎储位；仁宗即位后优容，宣德初他终于起兵反叛。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-118",
+      "mingshi-008"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-dai-shan",
+    "from": "hongzhi",
+    "to": "dai-shan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "左都御史。孝宗令其与马文升主持考察。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-183",
+      "mingshi-182"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-empress-zhang",
+    "from": "hongzhi",
+    "to": "empress-zhang-hongzhi",
+    "type": "夫妻",
+    "direction": "undirected",
+    "note": "成化二十三年册后。封其父弟，诸臣论外戚而帝不问。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-114",
+      "mingshi-015"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-li-dongyang",
+    "from": "hongzhi",
+    "to": "li-dongyang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "五年专典诰敕，八年预机务，十八年受顾命。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-181",
+      "mingshi-015"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-li-dongyang-xie-qian",
+    "from": "li-dongyang",
+    "to": "xie-qian",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "八年二月同受诏预机务，后一起受顾命。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-181",
+      "mingshi-015"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-liu-daxia",
+    "from": "hongzhi",
+    "to": "liu-daxia",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "用其治河、理饷、掌兵部，并听劝阻出塞。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-182",
+      "mingshi-015"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-liu-daxia-dai-shan",
+    "from": "liu-daxia",
+    "to": "dai-shan",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同年进士。出师之议，戴珊从旁赞助刘大夏。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-183",
+      "mingshi-182"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-liu-jian",
+    "from": "hongzhi",
+    "to": "liu-jian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "东宫讲官，十一月入阁，十一年为首辅，十八年受顾命。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-181",
+      "mingshi-015"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-liu-jian-li-dongyang",
+    "from": "liu-jian",
+    "to": "li-dongyang",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同在内阁，疏谏、议边与顾命一起署名。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-181"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-liu-jian-xie-qian",
+    "from": "liu-jian",
+    "to": "xie-qian",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同辅政、同受顾命，武宗初亦同致仕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-181"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-liu-jian-xu-pu",
+    "from": "liu-jian",
+    "to": "xu-pu",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同在内阁；十一年刘健代徐溥为首辅。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-181"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-ma-wensheng",
+    "from": "hongzhi",
+    "to": "ma-wensheng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "长兵部十余年，晚年掌吏部，崩时仍在任。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-182",
+      "mingshi-015"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-ma-wensheng-dai-shan",
+    "from": "ma-wensheng",
+    "to": "dai-shan",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "十七年同受暖阁之谕，主持京官考察。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-183",
+      "mingshi-182",
+      "mingshi-015"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-qiu-jun",
+    "from": "hongzhi",
+    "to": "qiu-jun",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "纳其书，四年令入阁；八年卒于任。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-181",
+      "mingshi-015"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-wang-shu",
+    "from": "hongzhi",
+    "to": "wang-shu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "召为吏部尚书；大计后责其沽名，听致仕而不赐敕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-182"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-wang-shu-dai-shan",
+    "from": "wang-shu",
+    "to": "dai-shan",
+    "type": "荐举",
+    "direction": "directed",
+    "note": "弘治二年王恕荐戴珊抚治郧阳。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-183",
+      "mingshi-182"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-wang-shu-liu-daxia",
+    "from": "wang-shu",
+    "to": "liu-daxia",
+    "type": "荐举",
+    "direction": "directed",
+    "note": "张秋河决，王恕等推荐刘大夏往治。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-182"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-wang-shu-qiu-jun",
+    "from": "wang-shu",
+    "to": "qiu-jun",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "大计中相争。王恕疑刘文泰之疏出丘濬指，因此去位。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-182",
+      "mingshi-181"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-xie-qian",
+    "from": "hongzhi",
+    "to": "xie-qian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "东宫讲官，八年受诏入阁，服除就职，同受顾命。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-181",
+      "mingshi-015"
+    ]
+  },
+  {
+    "id": "rel-hongzhi-xu-pu",
+    "from": "hongzhi",
+    "to": "xu-pu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "十月入阁，五年为首辅，十一年致仕，赠谥优厚。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-181",
+      "mingshi-015"
+    ]
+  },
+  {
+    "id": "rel-hu-ying-jin-youzi",
+    "from": "hu-ying",
+    "to": "jin-youzi",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "胡濙掌礼部、金幼孜以大学士兼礼部，在典礼与朝贡事务上共事，职责多有交叠。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-169",
+      "mingshi-148"
+    ]
+  },
+  {
+    "id": "rel-huang-fu-chen-xuan",
+    "from": "huang-fu",
+    "to": "chen-xuan",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "宣德四年黄福与平江伯陈瑄同董漕事，议令江南民转粟淮徐、军士接运至京，民称便。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-154",
+      "mingshi-153"
+    ]
+  },
+  {
+    "id": "rel-huang-fu-li-qing",
+    "from": "huang-fu",
+    "to": "li-qing",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "黄福再抚交趾，李庆参赞柳升军务，同预宣德初交趾之役；柳升败后，黄福被执送出境，李庆病卒军中。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-154",
+      "mingshi-150"
+    ]
+  },
+  {
+    "id": "rel-huang-zicheng-li-jinglong",
+    "from": "huang-zicheng",
+    "to": "li-jinglong",
+    "type": "荐举",
+    "direction": "directed",
+    "note": "耿炳文兵败后，黄子澄力荐李景隆代之，建文遂赐斧钺专征；白沟河丧师后，子澄又请斩景隆以谢天下。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-126",
+      "mingshi-141"
+    ]
+  },
+  {
+    "id": "rel-ji-gang-xie-jin",
+    "from": "ji-gang",
+    "to": "xie-jin",
+    "type": "政敌",
+    "direction": "directed",
+    "note": "纪纲承成祖之意，以酒醉解缙埋雪中致死；二人一为诏狱之主，一为下狱之囚，势同水火。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-307",
+      "mingshi-147"
+    ]
+  },
+  {
+    "id": "rel-jiajing-andan",
+    "from": "jiajing",
+    "to": "andan",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "求贡屡拒。二十九年八月俺答薄京师，终嘉靖之世未封。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-327",
+      "mingshi-018"
+    ]
+  },
+  {
+    "id": "rel-jiajing-gui-e",
+    "from": "jiajing",
+    "to": "gui-e",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "大礼疏被手批，八年二月入阁，十年致仕卒。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-196",
+      "mingshi-017"
+    ]
+  },
+  {
+    "id": "rel-jiajing-hai-rui",
+    "from": "jiajing",
+    "to": "hai-rui",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "四十五年二月上疏，下锦衣卫狱，世宗崩后才获释。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-226",
+      "mingshi-018"
+    ]
+  },
+  {
+    "id": "rel-jiajing-hu-zongxian",
+    "from": "jiajing",
+    "to": "hu-zongxian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "总督讨倭，献白鹿得赏，后下狱瘐死。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-205",
+      "mingshi-018"
+    ]
+  },
+  {
+    "id": "rel-jiajing-hu-zongxian-qi-jiguang",
+    "from": "hu-zongxian",
+    "to": "qi-jiguang",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "胡宗宪总督时，戚继光在浙东练兵，并受檄援闽。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-205",
+      "mingshi-212"
+    ]
+  },
+  {
+    "id": "rel-jiajing-hu-zongxian-yu-dayou",
+    "from": "hu-zongxian",
+    "to": "yu-dayou",
+    "type": "弹劾",
+    "direction": "directed",
+    "note": "柯梅倭南走，胡宗宪委罪俞大猷纵贼，俞大猷下诏狱。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-212",
+      "mingshi-205"
+    ]
+  },
+  {
+    "id": "rel-jiajing-xia-yan",
+    "from": "jiajing",
+    "to": "xia-yan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "以分郊、亲蚕入阁，二十七年十月弃市。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-196",
+      "mingshi-018"
+    ]
+  },
+  {
+    "id": "rel-jiajing-yan-shifan",
+    "from": "jiajing",
+    "to": "yan-shifan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "代严嵩票拟，四十四年三月被斩。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-308",
+      "mingshi-018"
+    ]
+  },
+  {
+    "id": "rel-jiajing-yan-song",
+    "from": "jiajing",
+    "to": "yan-song",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "二十一年入阁，夏言死后久掌票拟，四十一年五月致仕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-308",
+      "mingshi-018"
+    ]
+  },
+  {
+    "id": "rel-jiajing-yan-song-hu-zongxian",
+    "from": "yan-song",
+    "to": "hu-zongxian",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "胡宗宪经赵文华结严嵩父子，岁遗金帛，后以严党被劾。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-205",
+      "mingshi-308"
+    ]
+  },
+  {
+    "id": "rel-jiajing-yan-song-xia-yan",
+    "from": "yan-song",
+    "to": "xia-yan",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "夏言以门客畜严嵩。香叶冠与河套事之后，夏言弃市，严嵩专票拟。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-308",
+      "mingshi-196"
+    ]
+  },
+  {
+    "id": "rel-jiajing-yan-song-xu-jie",
+    "from": "yan-song",
+    "to": "xu-jie",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "徐阶渐亲而后严嵩致仕。坐世蕃大逆，严嵩传写明是徐阶之意。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-308"
+    ]
+  },
+  {
+    "id": "rel-jiajing-yan-song-yan-shifan",
+    "from": "yan-song",
+    "to": "yan-shifan",
+    "type": "父子",
+    "direction": "directed",
+    "note": "世蕃由父任入仕，代父票拟，严嵩称之为东楼。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-308"
+    ]
+  },
+  {
+    "id": "rel-jiajing-yan-song-yang-jisheng",
+    "from": "yan-song",
+    "to": "yang-jisheng",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "杨继盛劾严嵩十大罪，被附于张经疏尾，三十四年十月弃市。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-209",
+      "mingshi-308"
+    ]
+  },
+  {
+    "id": "rel-jiajing-yang-jisheng",
+    "from": "jiajing",
+    "to": "yang-jisheng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "争马市被贬，劾严嵩后于三十四年十月弃市。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-209",
+      "mingshi-018"
+    ]
+  },
+  {
+    "id": "rel-jiajing-yu-dayou",
+    "from": "jiajing",
+    "to": "yu-dayou",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "王江泾有功，岑港之役下诏狱，后复起平倭。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-212",
+      "mingshi-018"
+    ]
+  },
+  {
+    "id": "rel-jiajing-yu-dayou-qi-jiguang",
+    "from": "yu-dayou",
+    "to": "qi-jiguang",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "平海卫、南澳水陆合击。谭纶叙功，戚继光居首，俞大猷次之。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-212"
+    ]
+  },
+  {
+    "id": "rel-jiajing-zhang-cong",
+    "from": "jiajing",
+    "to": "zhang-cong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "因大礼疏见用，六年入阁，十年赐名孚敬，十八年卒后谥文忠。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-196",
+      "mingshi-017"
+    ]
+  },
+  {
+    "id": "rel-jiajing-zhang-cong-gui-e",
+    "from": "zhang-cong",
+    "to": "gui-e",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同主大礼，先后入阁。同居政府之后转相失。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-196"
+    ]
+  },
+  {
+    "id": "rel-jiajing-zhang-cong-xia-yan",
+    "from": "zhang-cong",
+    "to": "xia-yan",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "夏言数讦张孚敬。孚敬构薛侃狱以害言，事败致仕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-196"
+    ]
+  },
+  {
+    "id": "rel-jianwen-fang-xiaoru",
+    "from": "jianwen",
+    "to": "fang-xiaoru",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "建文即位即召方孝孺为翰林侍讲，倚以文翰与制度；城破后孝孺拒草即位诏殉难，是建文朝君臣相知的典型。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-141"
+    ]
+  },
+  {
+    "id": "rel-jianwen-geng-bingwen",
+    "from": "jianwen",
+    "to": "geng-bingwen",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "建文以耿炳文为大将军北伐，真定兵败后以李景隆代之；永乐初炳文被劾僭妄，惧罪自尽。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-130"
+    ]
+  },
+  {
+    "id": "rel-jianwen-huang-zicheng",
+    "from": "jianwen",
+    "to": "huang-zicheng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "黄子澄以伴读东宫之旧受知，主持削藩之议并荐李景隆为将；南京陷落后被执，不屈而死。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-141"
+    ]
+  },
+  {
+    "id": "rel-jianwen-li-jinglong",
+    "from": "jianwen",
+    "to": "li-jinglong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "建文用李景隆为大将军北伐，赐斧钺专征，却屡战屡败；金川门之变，景隆开城降燕，君臣关系以背叛告终。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-126"
+    ]
+  },
+  {
+    "id": "rel-jianwen-ping-an",
+    "from": "jianwen",
+    "to": "ping-an",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "建文以平安为都督佥事，倚其抗燕；灵璧兵败被俘，永乐七年下狱自尽。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-144"
+    ]
+  },
+  {
+    "id": "rel-jianwen-qi-tai",
+    "from": "jianwen",
+    "to": "qi-tai",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "齐泰以兵部尚书主持削藩与调兵，建文对其言听计从；燕王以诛齐黄为名起兵，齐泰一度被罢，终殉难。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-141"
+    ]
+  },
+  {
+    "id": "rel-jianwen-sheng-yong",
+    "from": "jianwen",
+    "to": "sheng-yong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "建文以盛庸为平燕将军，倚其与铁铉守山东、战东昌；燕军渡江后盛庸兵败，永乐初被劾自杀。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-144"
+    ]
+  },
+  {
+    "id": "rel-jianwen-tie-xuan",
+    "from": "jianwen",
+    "to": "tie-xuan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "建文擢铁铉为山东布政使、兵部尚书，倚为山东屏障；铁铉守济南、战东昌，被执后骂贼不屈而死。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-142"
+    ]
+  },
+  {
+    "id": "rel-jianwen-xu-huizu",
+    "from": "jianwen",
+    "to": "xu-huizu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "建文倚徐辉祖为勋戚屏障，辉祖率军抗燕；南京陷落后独守父祠不降，被削爵幽禁。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-125"
+    ]
+  },
+  {
+    "id": "rel-jianwen-xu-zengshou",
+    "from": "jianwen",
+    "to": "xu-zengshou",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "徐增寿身为建文朝左都督，却暗通燕王；燕军渡江后建文召问，增寿不答，被手刃于殿上。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-125"
+    ]
+  },
+  {
+    "id": "rel-jianwen-zhu-di",
+    "from": "jianwen",
+    "to": "zhu-di",
+    "type": "叔侄",
+    "direction": "undirected",
+    "note": "朱棣为朱元璋第四子、建文帝之叔，靖难以清君侧为名起兵，最终夺取侄儿的皇位，叔侄关系是靖难的核心。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004"
+    ]
+  },
+  {
+    "id": "rel-jingtai-chen-xun",
+    "from": "jingtai",
+    "to": "chen-xun",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "景帝信任陈循居中策划，易储前赐金使其不敢争；复位后陈循杖戍铁岭。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-168"
+    ]
+  },
+  {
+    "id": "rel-jingtai-chen-xun-gao-gu",
+    "from": "chen-xun",
+    "to": "gao-gu",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "二人同在景泰内阁。高谷与陈循不相能，乡试案中高谷力言考官无私，与陈循对立。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-168",
+      "mingshi-169"
+    ]
+  },
+  {
+    "id": "rel-jingtai-chen-xun-wang-wen",
+    "from": "chen-xun",
+    "to": "wang-wen",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "王文入阁后与陈循相合，共构顺天乡试考官，又一同排挤高谷。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-168"
+    ]
+  },
+  {
+    "id": "rel-jingtai-gao-gu",
+    "from": "jingtai",
+    "to": "gao-gu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "高谷请厚迎上皇，景帝不从亦不罪；易储加官，高谷持正而不能止。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-169"
+    ]
+  },
+  {
+    "id": "rel-jingtai-gao-gu-wang-wen",
+    "from": "gao-gu",
+    "to": "wang-wen",
+    "type": "荐举",
+    "direction": "directed",
+    "note": "高谷欲引王文牵制陈循，疏请增阁员，王文因而入阁；其后王文转与陈循相合，数挤高谷。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-168"
+    ]
+  },
+  {
+    "id": "rel-jingtai-jiang-yuan",
+    "from": "jingtai",
+    "to": "jiang-yuan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "郕王监国时因江渊主固守而超擢，景泰元年入阁；后调工部，复辟后戍辽东。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-168",
+      "mingshi-011"
+    ]
+  },
+  {
+    "id": "rel-jingtai-li-shi",
+    "from": "jingtai",
+    "to": "li-shi",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "景泰元年六月李实奉使瓦剌，还报也先请和；十月出抚湖广，迎驾由杨善完成。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171",
+      "mingshi-011"
+    ]
+  },
+  {
+    "id": "rel-jingtai-shi-heng",
+    "from": "jingtai",
+    "to": "shi-heng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "监国时石亨总京营，城下与于谦破敌；景泰八年正月石亨迎英宗复位，景泰君臣关系终结。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-011",
+      "mingshi-173"
+    ]
+  },
+  {
+    "id": "rel-jingtai-wang-wen",
+    "from": "jingtai",
+    "to": "wang-wen",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "景帝用王文掌院、巡江淮并入阁，易储时王文率先承命；夺门后王文与于谦同斩。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-168",
+      "mingshi-012"
+    ]
+  },
+  {
+    "id": "rel-jingtai-wang-wen-yu-qian",
+    "from": "wang-wen",
+    "to": "yu-qian",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "二人同仕景泰，夺门后同被诬谋立外藩，同斩于市；本传谓王文之死为诬。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-168",
+      "mingshi-170"
+    ]
+  },
+  {
+    "id": "rel-jingtai-wang-yining",
+    "from": "jingtai",
+    "to": "wang-yining",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "王一宁景泰二年十二月入阁，易储时与阁臣同受赏，三年七月卒。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-011",
+      "mingshi-168"
+    ]
+  },
+  {
+    "id": "rel-jingtai-wang-zhi",
+    "from": "jingtai",
+    "to": "wang-zhi",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "王直领衔劝进，又力请遣使迎上皇，易储时被强令署名，病中请复沂王。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-169",
+      "mingshi-011"
+    ]
+  },
+  {
+    "id": "rel-jingtai-wang-zhi-hu-ying",
+    "from": "wang-zhi",
+    "to": "hu-ying",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "王直与胡濙同主遣使、同请奉迎从厚，易储与复储时亦同在廷议。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-169"
+    ]
+  },
+  {
+    "id": "rel-jingtai-xiao-zi",
+    "from": "jingtai",
+    "to": "xiao-zi",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "萧镃景泰二年入阁，当面对易储表示不可，景帝不听，仍加太子少师。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-168"
+    ]
+  },
+  {
+    "id": "rel-jingtai-yang-shan",
+    "from": "jingtai",
+    "to": "yang-shan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "景帝派杨善使瓦剌，因其迎驾超出初遣之意而薄赏；杨善后预夺门，封兴济伯。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171",
+      "mingshi-012"
+    ]
+  },
+  {
+    "id": "rel-jingtai-yang-shan-li-shi",
+    "from": "yang-shan",
+    "to": "li-shi",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "李实于景泰元年六月先使瓦剌，杨善七月继往，最终由杨善奉上皇还京。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171",
+      "mingshi-011"
+    ]
+  },
+  {
+    "id": "rel-jingtai-yang-shan-shi-heng",
+    "from": "yang-shan",
+    "to": "shi-heng",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "杨善与石亨、曹吉祥结交，天顺元年正月同预迎太上皇复位，杨善封兴济伯。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171",
+      "mingshi-012"
+    ]
+  },
+  {
+    "id": "rel-jingtai-yingzong",
+    "from": "jingtai",
+    "to": "yingzong",
+    "type": "兄弟",
+    "direction": "undirected",
+    "note": "二人同为宣宗子。景帝遥尊英宗为太上皇，迎入南宫；景泰八年英宗复位，废景帝为郕王。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-011",
+      "mingshi-012"
+    ]
+  },
+  {
+    "id": "rel-jingtai-yu-qian",
+    "from": "jingtai",
+    "to": "yu-qian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "景帝任于谦为兵部尚书，提督军务，城守与团营皆倚之；夺门后于谦被杀，非景帝所为。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-170",
+      "mingshi-011"
+    ]
+  },
+  {
+    "id": "rel-jingtai-zhu-jianji",
+    "from": "jingtai",
+    "to": "zhu-jianji",
+    "type": "父子",
+    "direction": "directed",
+    "note": "朱见济为景帝子，母杭妃。景泰三年五月立为皇太子，四年十一月薨，谥怀献。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-011",
+      "mingshi-113"
+    ]
+  },
+  {
+    "id": "rel-ke-shi-wei-zhongxian",
+    "from": "ke-shi",
+    "to": "wei-zhongxian",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "传文写她先与魏朝对食，后与忠贤相结，并在杨涟上疏时从旁为他分说。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-305"
+    ]
+  },
+  {
+    "id": "rel-kuang-zhong-zhou-chen",
+    "from": "kuang-zhong",
+    "to": "zhou-chen",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "况钟知苏州，周忱巡抚江南，二人悉心计划，奏免苏松逋赋七十余万石；凡周忱善政，况钟皆协力成之。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-161",
+      "mingshi-153"
+    ]
+  },
+  {
+    "id": "rel-lan-yu-chang-yuchun",
+    "from": "lan-yu",
+    "to": "chang-yuchun",
+    "type": "姻亲",
+    "direction": "undirected",
+    "note": "蓝玉是常遇春妻弟，早年隶常遇春帐下。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-132"
+    ]
+  },
+  {
+    "id": "rel-li-chengliang-li-rusong",
+    "from": "li-chengliang",
+    "to": "li-rusong",
+    "type": "父子",
+    "direction": "directed",
+    "note": "李如松是李成梁长子，继承将门事业。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-238"
+    ]
+  },
+  {
+    "id": "rel-li-jinglong-geng-bingwen",
+    "from": "li-jinglong",
+    "to": "geng-bingwen",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "耿炳文真定兵败后，李景隆代为大将军；朝议以景隆年少不知兵，二人形成新旧主帅的对照与竞争。",
+    "certainty": "disputed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-130"
+    ]
+  },
+  {
+    "id": "rel-li-shanchang-hu-weiyong",
+    "from": "li-shanchang",
+    "to": "hu-weiyong",
+    "type": "荐举",
+    "direction": "directed",
+    "note": "李善长荐举胡惟庸，后两家结为姻亲；胡案后李善长被追论“知逆谋不举”。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-127",
+      "mingshi-308"
+    ]
+  },
+  {
+    "id": "rel-li-shanchang-xu-da",
+    "from": "li-shanchang",
+    "to": "xu-da",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "李善长主政务、徐达主军事，同为明初开国核心。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-125",
+      "mingshi-127"
+    ]
+  },
+  {
+    "id": "rel-li-shi-mian-yang-shiqi",
+    "from": "li-shi-mian",
+    "to": "yang-shiqi",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同出翰林系统，李时勉因言事下狱，杨士奇等老臣在宣德初为其转圜，使其复官。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-163",
+      "mingshi-148"
+    ]
+  },
+  {
+    "id": "rel-li-xian-cao-jixiang",
+    "from": "li-xian",
+    "to": "cao-jixiang",
+    "type": "政敌",
+    "direction": "directed",
+    "note": "李贤入阁后裁抑曹吉祥冒功请托，曹吉祥恨之；天顺五年曹钦起兵，直攻李贤宅，李贤被伤。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-012",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-liu-ji-hu-weiyong",
+    "from": "liu-ji",
+    "to": "hu-weiyong",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "刘基曾评价胡惟庸“譬之驾，惧其僨辕”，反对其为相；胡惟庸掌权后借谈洋之事报复刘基。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-128",
+      "mingshi-308"
+    ]
+  },
+  {
+    "id": "rel-liu-ji-li-shanchang",
+    "from": "liu-ji",
+    "to": "li-shanchang",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "两人在法令与政务上多次冲突；刘基执法严，李善长多回护旧部，关系紧张。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-127",
+      "mingshi-128"
+    ]
+  },
+  {
+    "id": "rel-liu-ji-song-lian",
+    "from": "liu-ji",
+    "to": "song-lian",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "刘基与宋濂同为浙东文臣代表，参与明初制度与文教。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-128",
+      "mingshi-128-songlian"
+    ]
+  },
+  {
+    "id": "rel-longqing-andan",
+    "from": "longqing",
+    "to": "andan",
+    "type": "其他",
+    "direction": "directed",
+    "note": "五年三月封为顺义王，六月受其贡马。贡使不许入京。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-019",
+      "mingshi-222"
+    ]
+  },
+  {
+    "id": "rel-longqing-chen-yiqin",
+    "from": "longqing",
+    "to": "chen-yiqin",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "裕邸讲官，书“忠贞”赐之。元年入阁，四年允其引疾。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-193",
+      "mingshi-019"
+    ]
+  },
+  {
+    "id": "rel-longqing-chen-zhang",
+    "from": "chen-yiqin",
+    "to": "zhang-juzheng",
+    "type": "荐举",
+    "direction": "directed",
+    "note": "陈以勤传称张居正为其所举之士。二人同日入阁。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-193",
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-longqing-chunfang-gao",
+    "from": "li-chunfang",
+    "to": "gao-gong",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "高拱再入后凌出李春芳之上，其门下王祯希意弹劾，春芳致仕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-193"
+    ]
+  },
+  {
+    "id": "rel-longqing-chunfang-zhang",
+    "from": "li-chunfang",
+    "to": "zhang-juzheng",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同在内阁。居正恃才视春芳蔑如，春芳三疏求去，居正答以可保令名。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-193",
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-longqing-fang-fengshi",
+    "from": "longqing",
+    "to": "fang-fengshi",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "四年巡抚大同，受把汉之降。御史劾之，帝听高拱，不予更换。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-222"
+    ]
+  },
+  {
+    "id": "rel-longqing-gao-gong",
+    "from": "longqing",
+    "to": "gao-gong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "裕邸旧讲官。元年五月罢，三年十二月召复入阁并掌吏部，六年五月受顾命。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-019",
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-longqing-gao-yi",
+    "from": "longqing",
+    "to": "gao-yi",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "大礼多出其议。六年四月入阁，五月受顾命，未几卒。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-193",
+      "mingshi-019"
+    ]
+  },
+  {
+    "id": "rel-longqing-gao-zhang",
+    "from": "gao-gong",
+    "to": "zhang-juzheng",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同在内阁。共主俺答封贡，隆庆末已生嫌隙，六年五月仍同受顾命。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-longqing-hai-rui",
+    "from": "longqing",
+    "to": "hai-rui",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "即位释之于狱。三年听其巡抚应天，优诏奖之，仍允改南京粮储。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-019",
+      "mingshi-226"
+    ]
+  },
+  {
+    "id": "rel-longqing-li-chunfang",
+    "from": "longqing",
+    "to": "li-chunfang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "留他为首辅，听其停修翔凤楼；五年五月允致仕，赐敕乘传。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-193",
+      "mingshi-019"
+    ]
+  },
+  {
+    "id": "rel-longqing-pan-jixun",
+    "from": "longqing",
+    "to": "pan-jixun",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "四年起他塞邳、睢决口，五年因运船漂没，听雒遵之劾而罢。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-223",
+      "mingshi-019"
+    ]
+  },
+  {
+    "id": "rel-longqing-qi-jiguang",
+    "from": "longqing",
+    "to": "qi-jiguang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "二年五月命总理蓟、昌、保定练兵，旋为蓟州总兵，许其建台。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-212"
+    ]
+  },
+  {
+    "id": "rel-longqing-siwei-chonggu",
+    "from": "zhang-siwei",
+    "to": "wang-chonggu",
+    "type": "其他",
+    "direction": "undirected",
+    "note": "张四维是王崇古姐姐的儿子，封贡议起时为崇古沟通高拱。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-219",
+      "mingshi-222"
+    ]
+  },
+  {
+    "id": "rel-longqing-tan-lun",
+    "from": "longqing",
+    "to": "tan-lun",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "元年召督蓟辽，从其练兵之请，并用张居正言抑制异议。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-222",
+      "mingshi-212"
+    ]
+  },
+  {
+    "id": "rel-longqing-tan-qi",
+    "from": "tan-lun",
+    "to": "qi-jiguang",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "一督蓟辽，一镇蓟州，分营练兵、筑台，时称谭、戚。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-222",
+      "mingshi-212"
+    ]
+  },
+  {
+    "id": "rel-longqing-wang-chonggu",
+    "from": "longqing",
+    "to": "wang-chonggu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "四年任宣大总督。纳其议，封俺答，加太子少保、兵部尚书。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-222",
+      "mingshi-019"
+    ]
+  },
+  {
+    "id": "rel-longqing-wang-fang",
+    "from": "wang-chonggu",
+    "to": "fang-fengshi",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "总督与大同巡抚共定受把汉、索赵全之计，封贡由此做成。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-222"
+    ]
+  },
+  {
+    "id": "rel-longqing-wei-xuezeng",
+    "from": "longqing",
+    "to": "wei-xuezeng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "隆庆初巡抚辽东，义院口破土蛮，后至吏部左侍郎。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-228"
+    ]
+  },
+  {
+    "id": "rel-longqing-yin-gao",
+    "from": "yin-shidan",
+    "to": "gao-gong",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "殷士儋由中旨入阁，阁中奋臂诟高拱，旋被许致仕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-193"
+    ]
+  },
+  {
+    "id": "rel-longqing-yin-shidan",
+    "from": "longqing",
+    "to": "yin-shidan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "旧讲官。四年十一月令入阁，肃藩之争不听，五年十一月允归。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-193",
+      "mingshi-019"
+    ]
+  },
+  {
+    "id": "rel-longqing-zhang-juzheng",
+    "from": "longqing",
+    "to": "zhang-juzheng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "裕邸讲官。元年二月入阁，预封贡与蓟镇之议，六年五月受顾命。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-019",
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-longqing-zhang-siwei",
+    "from": "longqing",
+    "to": "zhang-siwei",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "直经筵，迁吏部侍郎。言者劾之，帝仍催他入朝，未至而崩。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-219"
+    ]
+  },
+  {
+    "id": "rel-lu-xiangsheng-yang-sichang",
+    "from": "lu-xiangsheng",
+    "to": "yang-sichang",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "卢象升主战，杨嗣昌主和，两人在崇祯朝战略上尖锐对立。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-252",
+      "mingshi-274"
+    ]
+  },
+  {
+    "id": "rel-mu-sheng-li-qing",
+    "from": "mu-sheng",
+    "to": "li-qing",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "宣德元年明廷分道讨黎利：沐晟自云南进兵，李庆参赞柳升自广西进兵，两路不相统属，皆未能取胜。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-126",
+      "mingshi-150"
+    ]
+  },
+  {
+    "id": "rel-mu-sheng-wang-ji",
+    "from": "mu-sheng",
+    "to": "wang-ji",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "沐晟世镇云南，王骥掌兵部；正统初麓川之役，沐晟先败卒于楚雄，王骥继之总督军务。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-126",
+      "mingshi-171"
+    ]
+  },
+  {
+    "id": "rel-nurhaci-yuan",
+    "from": "nurhaci",
+    "to": "yuan-chonghuan",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "宁远解围在正月，袁传记八月崇焕遣使吊其丧。不写作炮伤致死。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-259"
+    ]
+  },
+  {
+    "id": "rel-ping-an-li-jinglong",
+    "from": "ping-an",
+    "to": "li-jinglong",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "平安从李景隆北伐，白沟河之战为南军前锋力战；景隆溃走，平安等部仍继续抗燕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-126",
+      "mingshi-144"
+    ]
+  },
+  {
+    "id": "rel-ping-an-sheng-yong",
+    "from": "ping-an",
+    "to": "sheng-yong",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "平安与盛庸同为建文朝后期倚重的将领，在山东、淮北互为犄角，共同支撑南军残局。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-144"
+    ]
+  },
+  {
+    "id": "rel-qi-tai-huang-zicheng",
+    "from": "qi-tai",
+    "to": "huang-zicheng",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "二人同参建文机务，共主削藩：齐泰主张先图燕王，黄子澄主张先削周、齐诸王，最终采黄议而行。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-141"
+    ]
+  },
+  {
+    "id": "rel-qiu-fu-zhang-fu",
+    "from": "qiu-fu",
+    "to": "zhang-fu",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "丘福与张辅皆靖难功臣，永乐初同列朝班；丘福北征覆没，张辅则南征安南，际遇迥异。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-006",
+      "mingshi-154"
+    ]
+  },
+  {
+    "id": "rel-shi-heng-cao-jixiang",
+    "from": "shi-heng",
+    "to": "cao-jixiang",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "石亨、曹吉祥同谋夺门，事成后并擅朝政，卖官鬻爵；后石亨败死，曹吉祥不自安，终举兵反。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-173",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-shi-heng-xu-youzhen",
+    "from": "shi-heng",
+    "to": "xu-youzhen",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "石亨、徐有贞合谋夺门，徐有贞以文臣主谋入阁；既得志，二人争权，徐有贞于天顺元年六月被石亨排陷下狱。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171",
+      "mingshi-173"
+    ]
+  },
+  {
+    "id": "rel-shi-heng-yang-hong",
+    "from": "shi-heng",
+    "to": "yang-hong",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "石亨与杨洪同为正统间边将，一守大同、一镇宣府；阳和败后石亨奔还，杨洪仍坚守宣府，二人处境迥异。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-173"
+    ]
+  },
+  {
+    "id": "rel-sun-chuanting-li-zicheng",
+    "from": "sun-chuanting",
+    "to": "li-zicheng",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "孙传庭是崇祯朝最后一位能正面击败李自成的明军统帅，最终战死潼关。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-262",
+      "mingshi-309"
+    ]
+  },
+  {
+    "id": "rel-taichang-cui-wensheng",
+    "from": "taichang",
+    "to": "cui-wensheng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "使他掌御药房。进大黄后病加重，召见杨涟时把他逐出。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-305",
+      "mingshi-244"
+    ]
+  },
+  {
+    "id": "rel-taichang-fang-congzhe",
+    "from": "taichang",
+    "to": "fang-congzhe",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "即位后仍为首辅，受顾命，承命传封太后。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-218",
+      "mingshi-021"
+    ]
+  },
+  {
+    "id": "rel-taichang-fang-congzhe-liu-yijing",
+    "from": "fang-congzhe",
+    "to": "liu-yijing",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同受顾命。移宫时从哲欲缓，一燝持不可，仍一起站到宫门前。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-218",
+      "mingshi-240"
+    ]
+  },
+  {
+    "id": "rel-taichang-li-kezhuo",
+    "from": "taichang",
+    "to": "li-kezhuo",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "大渐之日宣李可灼进红丸，服后称忠臣，次日崩。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-021",
+      "mingshi-218"
+    ]
+  },
+  {
+    "id": "rel-taichang-li-kezhuo-cui-wensheng",
+    "from": "li-kezhuo",
+    "to": "cui-wensheng",
+    "type": "其他",
+    "direction": "undirected",
+    "note": "文升先用大黄，可灼后进红丸。外廷并论二人，本纪不写通谋。",
+    "certainty": "disputed",
+    "sourceIds": [
+      "mingshi-305",
+      "mingshi-218"
+    ]
+  },
+  {
+    "id": "rel-taichang-li-xuanzhi",
+    "from": "taichang",
+    "to": "li-xuanzhi",
+    "type": "其他",
+    "direction": "undirected",
+    "note": "东宫选侍，不是皇后。即位后居乾清，疾中谕封皇贵妃，崩后移宫决裂。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-114",
+      "mingshi-244"
+    ]
+  },
+  {
+    "id": "rel-taichang-liu-yijing",
+    "from": "taichang",
+    "to": "liu-yijing",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "八月入阁，病中召见，受托辅佐皇长子。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-240",
+      "mingshi-021"
+    ]
+  },
+  {
+    "id": "rel-taichang-liu-yijing-yang-lian",
+    "from": "liu-yijing",
+    "to": "yang-lian",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "崩日同入乾清，一起拥皇长子出宫，并催选侍移宫。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-244",
+      "mingshi-240"
+    ]
+  },
+  {
+    "id": "rel-taichang-wang-an",
+    "from": "taichang",
+    "to": "wang-an",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "东宫伴读。即位后擢司礼秉笔，劝发帑、起直臣。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-305"
+    ]
+  },
+  {
+    "id": "rel-taichang-wang-an-li-xuanzhi",
+    "from": "wang-an",
+    "to": "li-xuanzhi",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "王安把她留住皇长子的事告诉外廷，并抱皇长子出乾清。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-305",
+      "mingshi-240"
+    ]
+  },
+  {
+    "id": "rel-taichang-xiong-tingbi",
+    "from": "taichang",
+    "to": "xiong-tingbi",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "神宗所任辽东经略。光宗在位一月，没有更换。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-021",
+      "mingshi-259"
+    ]
+  },
+  {
+    "id": "rel-taichang-xiong-tingbi-yuan-yingtai",
+    "from": "xiong-tingbi",
+    "to": "yuan-yingtai",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "应泰在永平供辽东军需，廷弼深赖之。光宗崩后应泰才继任经略。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-259"
+    ]
+  },
+  {
+    "id": "rel-taichang-yang-lian",
+    "from": "taichang",
+    "to": "yang-lian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "不豫时召见杨涟，逐崔文升，使他预闻顾命。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-244",
+      "mingshi-021"
+    ]
+  },
+  {
+    "id": "rel-taichang-yang-lian-cui-wensheng",
+    "from": "yang-lian",
+    "to": "cui-wensheng",
+    "type": "弹劾",
+    "direction": "directed",
+    "note": "杨涟劾崔文升误用攻伐之药，并疑流言是为了卸罪。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-244",
+      "mingshi-305"
+    ]
+  },
+  {
+    "id": "rel-taichang-yang-lian-fang-congzhe",
+    "from": "yang-lian",
+    "to": "fang-congzhe",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "杨涟劾崔文升时并及方从哲。移宫时从哲主缓，涟持不可。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-244",
+      "mingshi-218"
+    ]
+  },
+  {
+    "id": "rel-taichang-yang-lian-wang-an",
+    "from": "yang-lian",
+    "to": "wang-an",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "神宗末涟请王安导太子入侍。崩后王安把选侍之谋告诉杨涟。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-244",
+      "mingshi-305"
+    ]
+  },
+  {
+    "id": "rel-taichang-yang-lian-zuo-guangdou",
+    "from": "yang-lian",
+    "to": "zuo-guangdou",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同催问安，崩后协力请移宫，朝野并称杨左。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-244"
+    ]
+  },
+  {
+    "id": "rel-taichang-yuan-yingtai",
+    "from": "taichang",
+    "to": "yuan-yingtai",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "在位时他于永平为辽东供饷。代熊廷弼经略在崩后。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-259"
+    ]
+  },
+  {
+    "id": "rel-taichang-zuo-guangdou",
+    "from": "taichang",
+    "to": "zuo-guangdou",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "光宗在世无召对。崩后光斗请移宫，并定泰昌年号的分界。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-244",
+      "mingshi-021"
+    ]
+  },
+  {
+    "id": "rel-taichang-zuo-guangdou-li-xuanzhi",
+    "from": "zuo-guangdou",
+    "to": "li-xuanzhi",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "光斗上疏请她离开乾清。选侍怒，要召他严谴。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-244"
+    ]
+  },
+  {
+    "id": "rel-tang-he-xu-da",
+    "from": "tang-he",
+    "to": "xu-da",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "汤和与徐达同为明初开国将领，参与北伐与东南防务。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-125",
+      "mingshi-126"
+    ]
+  },
+  {
+    "id": "rel-tian-wei-guangwei",
+    "from": "tian-ergeng",
+    "to": "wei-guangwei",
+    "type": "姻亲",
+    "direction": "undirected",
+    "note": "阉党传写二人缔姻，并有“大儿田尔耕”之谣。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306"
+    ]
+  },
+  {
+    "id": "rel-tian-xu",
+    "from": "tian-ergeng",
+    "to": "xu-xianchun",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同号五彪。一掌锦衣，一掌镇抚。崇祯元年六月并诛。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306"
+    ]
+  },
+  {
+    "id": "rel-tianqi-cui-chengxiu",
+    "from": "tianqi",
+    "to": "cui-chengxiu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "附魏忠贤，官至兵部尚书兼左都御史。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306"
+    ]
+  },
+  {
+    "id": "rel-tianqi-gu-bingqian",
+    "from": "tianqi",
+    "to": "gu-bingqian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "三年入阁，票拟多顺魏忠贤。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306"
+    ]
+  },
+  {
+    "id": "rel-tianqi-hong-taiji",
+    "from": "tianqi",
+    "to": "hong-taiji",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "六年八月以后明史称太宗文皇帝。七年有朝鲜之役与宁锦之役。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-259",
+      "mingshi-022"
+    ]
+  },
+  {
+    "id": "rel-tianqi-huang-liji",
+    "from": "tianqi",
+    "to": "huang-liji",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "五年八月以同乡被引进内阁，后为首辅。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306",
+      "mingshi-022"
+    ]
+  },
+  {
+    "id": "rel-tianqi-ke-shi",
+    "from": "tianqi",
+    "to": "ke-shi",
+    "type": "其他",
+    "direction": "directed",
+    "note": "乳母，封奉圣夫人。不是母子，也不是后妃。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-305",
+      "mingshi-022"
+    ]
+  },
+  {
+    "id": "rel-tianqi-nurhaci",
+    "from": "tianqi",
+    "to": "nurhaci",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "辽东战事的双方。明史以太祖高皇帝称努尔哈赤，晏驾在天启六年八月。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-259",
+      "mingshi-022"
+    ]
+  },
+  {
+    "id": "rel-tianqi-sun-chengzong",
+    "from": "tianqi",
+    "to": "sun-chengzong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "督师时决守宁远。五年十月被高第接替，不在宁远围城的现场。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-250",
+      "mingshi-259"
+    ]
+  },
+  {
+    "id": "rel-tianqi-wei-guangwei",
+    "from": "tianqi",
+    "to": "wei-guangwei",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "三年入阁，五年八月罢。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-022",
+      "mingshi-305"
+    ]
+  },
+  {
+    "id": "rel-tianqi-wei-zhongxian",
+    "from": "tianqi",
+    "to": "wei-zhongxian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "司礼秉笔并总督东厂。七年八月病中仍称其忠贞可托。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-305",
+      "mingshi-022"
+    ]
+  },
+  {
+    "id": "rel-tianqi-yuan-chonghuan",
+    "from": "tianqi",
+    "to": "yuan-chonghuan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宁远解围后升佥都御史、巡抚辽东。宁锦之后于七年七月被罢。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-022",
+      "mingshi-259"
+    ]
+  },
+  {
+    "id": "rel-tie-xuan-sheng-yong",
+    "from": "tie-xuan",
+    "to": "sheng-yong",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "白沟河败后，铁铉与盛庸收溃卒共守济南，又合兵东昌大破燕军，是建文朝后期最得力的搭档。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-142",
+      "mingshi-144"
+    ]
+  },
+  {
+    "id": "rel-wang-guangyang-hu-weiyong",
+    "from": "wang-guangyang",
+    "to": "hu-weiyong",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "汪广洋与胡惟庸同朝为相，遇事依违，未能揭发胡惟庸。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-127"
+    ]
+  },
+  {
+    "id": "rel-wanli-bobai-lirusong",
+    "from": "bo-bai",
+    "to": "li-rusong",
+    "type": "敌对",
+    "direction": "directed",
+    "note": "万历二十年李如松提督陕西军务讨哱拜。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-020"
+    ]
+  },
+  {
+    "id": "rel-wanli-chongzhen",
+    "from": "wanli",
+    "to": "chongzhen",
+    "type": "祖孙",
+    "direction": "directed",
+    "note": "万历帝是崇祯帝的祖父；崇祯帝为光宗第五子、万历帝之孙。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-020",
+      "mingshi-023"
+    ]
+  },
+  {
+    "id": "rel-wanli-dusong-nurhaci",
+    "from": "du-song",
+    "to": "nurhaci",
+    "type": "敌对",
+    "direction": "directed",
+    "note": "本纪书杜松遇大清兵于吉林崖战死。人物档以努尔哈赤对这一方。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-021"
+    ]
+  },
+  {
+    "id": "rel-wanli-empress-li",
+    "from": "wanli",
+    "to": "empress-li",
+    "type": "母子",
+    "direction": "directed",
+    "note": "李太后是神宗生母，严格管教神宗，并支持张居正辅政。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-114"
+    ]
+  },
+  {
+    "id": "rel-wanli-feng-bao",
+    "from": "wanli",
+    "to": "feng-bao",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "冯保是神宗童年“大伴”，万历初年掌司礼监；张居正死后被贬。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-305"
+    ]
+  },
+  {
+    "id": "rel-wanli-gao-gong",
+    "from": "wanli",
+    "to": "gao-gong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "高拱是隆庆末年顾命首辅，神宗即位后不久被排挤去职。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-wanli-gu-xiancheng",
+    "from": "wanli",
+    "to": "gu-xiancheng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "顾宪成是万历朝官员，因批评朝政被贬，后以东林清议影响朝局。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-231"
+    ]
+  },
+  {
+    "id": "rel-wanli-li-chengliang",
+    "from": "wanli",
+    "to": "li-chengliang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "李成梁镇守辽东三十年，是万历朝最重要的边将之一。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-238"
+    ]
+  },
+  {
+    "id": "rel-wanli-li-rusong",
+    "from": "wanli",
+    "to": "li-rusong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "神宗任命李如松为东征提督，率军援朝。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-238"
+    ]
+  },
+  {
+    "id": "rel-wanli-magui-yanghao",
+    "from": "ma-gui",
+    "to": "yang-hao",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "蔚山不克，本纪书二人奔王京。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-021"
+    ]
+  },
+  {
+    "id": "rel-wanli-qi-jiguang",
+    "from": "wanli",
+    "to": "qi-jiguang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "戚继光在万历初年镇守蓟门，受张居正支持；张居正死后被调离、罢归。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-212",
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-wanli-shen-shixing",
+    "from": "wanli",
+    "to": "shen-shixing",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "申时行是万历中期首辅，神宗倚其调和朝局。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-218"
+    ]
+  },
+  {
+    "id": "rel-wanli-song-lirusong",
+    "from": "song-yingchang",
+    "to": "li-rusong",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同年经略与总兵同赴朝鲜，十二月同被召还。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-020"
+    ]
+  },
+  {
+    "id": "rel-wanli-xingjie-yangyinglong",
+    "from": "xing-jie",
+    "to": "yang-yinglong",
+    "type": "敌对",
+    "direction": "directed",
+    "note": "邢玠总督川贵，讨播州宣慰使杨应龙。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-020"
+    ]
+  },
+  {
+    "id": "rel-wanli-xu-jie",
+    "from": "wanli",
+    "to": "xu-jie",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "徐阶是嘉靖、隆庆之际首辅，神宗即位时已致仕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-wanli-yanghao-dusong",
+    "from": "yang-hao",
+    "to": "du-song",
+    "type": "同僚",
+    "direction": "directed",
+    "note": "杨镐辽阳誓师，杜松分道出塞。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-021"
+    ]
+  },
+  {
+    "id": "rel-wanli-yanghao-liuting",
+    "from": "yang-hao",
+    "to": "liu-ting",
+    "type": "同僚",
+    "direction": "directed",
+    "note": "刘綎在杨镐麾下出塞，战死于阿布达里冈。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-021"
+    ]
+  },
+  {
+    "id": "rel-wanli-yanghao-malin",
+    "from": "yang-hao",
+    "to": "ma-lin",
+    "type": "同僚",
+    "direction": "directed",
+    "note": "马林在杨镐麾下出塞，兵败于飞芬山。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-021"
+    ]
+  },
+  {
+    "id": "rel-wanli-zhang-juzheng",
+    "from": "wanli",
+    "to": "zhang-juzheng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "神宗幼年即位，张居正以首辅兼师保身份辅政近十年；神宗亲政后对其抄家夺爵。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-020",
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-wanli-zheng-guifei",
+    "from": "wanli",
+    "to": "zheng-guifei",
+    "type": "夫妻",
+    "direction": "undirected",
+    "note": "郑贵妃是神宗宠妃，国本之争的中心人物。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-114"
+    ]
+  },
+  {
+    "id": "rel-wanli-zhu-changluo",
+    "from": "wanli",
+    "to": "zhu-changluo",
+    "type": "父子",
+    "direction": "directed",
+    "note": "朱常洛是神宗长子，国本之争后于1601年立为太子。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-021"
+    ]
+  },
+  {
+    "id": "rel-wanli-zhu-changxun",
+    "from": "wanli",
+    "to": "zhu-changxun",
+    "type": "父子",
+    "direction": "directed",
+    "note": "朱常洵是神宗第三子，封福王，国本之争的另一主角。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-120"
+    ]
+  },
+  {
+    "id": "rel-wei-ji-gu-zuo",
+    "from": "wei-ji",
+    "to": "gu-zuo",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "魏骥与顾佐同以清介刚直著称，《明史》同卷立传；魏骥宣德初任吏部考功，顾佐掌都察院。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-158"
+    ]
+  },
+  {
+    "id": "rel-wu-sangui-li-zicheng",
+    "from": "wu-sangui",
+    "to": "li-zicheng",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "吴三桂先欲降李自成，后引清军在山海关击败大顺军。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-309"
+    ]
+  },
+  {
+    "id": "rel-xia-yuanji-zhang-fu",
+    "from": "xia-yuanji",
+    "to": "zhang-fu",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "夏原吉掌户部，为张辅征安南调度军饷；张辅三定交阯，二人一理财一用兵，共支南征。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-149",
+      "mingshi-154"
+    ]
+  },
+  {
+    "id": "rel-xie-jin-xia-yuanji",
+    "from": "xie-jin",
+    "to": "xia-yuanji",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "二人同朝预机务，皆永乐初重臣；解缙以文才得幸，夏原吉以理财见任，后皆历经沉浮。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-147",
+      "mingshi-149"
+    ]
+  },
+  {
+    "id": "rel-xie-jin-yang-rong",
+    "from": "xie-jin",
+    "to": "yang-rong",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "二人同入直文渊阁，为永乐初内阁首批阁臣，同预机务，然解缙锋芒外露，杨荣以谨慎自守。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-147",
+      "mingshi-148"
+    ]
+  },
+  {
+    "id": "rel-xie-jin-yao-guangxiao",
+    "from": "xie-jin",
+    "to": "yao-guangxiao",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "永乐初同预修书之役，解缙总裁、姚广孝监修，共主《永乐大典》，然二人位望与性子迥异。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-147",
+      "mingshi-145"
+    ]
+  },
+  {
+    "id": "rel-xu-huizu-xu-zengshou",
+    "from": "xu-huizu",
+    "to": "xu-zengshou",
+    "type": "兄弟",
+    "direction": "undirected",
+    "note": "二人同为徐达之子：辉祖袭魏国公，始终忠于建文；增寿暗通燕王，被建文手刃，兄弟分属两方。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-125"
+    ]
+  },
+  {
+    "id": "rel-xu-yang-lian",
+    "from": "xu-xianchun",
+    "to": "yang-lian",
+    "type": "敌对",
+    "direction": "directed",
+    "note": "杨涟死于许显纯主持的镇抚司，供状由显纯自拟。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306"
+    ]
+  },
+  {
+    "id": "rel-xuande-chen-xuan",
+    "from": "xuande",
+    "to": "chen-xuan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宣宗即位命陈瑄守淮安、督漕运如故；宣德六年采其兑运之议，宣德八年陈瑄卒于官，追封赐谥。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-153"
+    ]
+  },
+  {
+    "id": "rel-xuande-gu-zuo",
+    "from": "xuande",
+    "to": "gu-zuo",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宣德三年都御史刘观以贪黜，宣宗用杨士奇、杨荣荐擢顾佐为右都御史，并在其被诬时予以回护。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-158"
+    ]
+  },
+  {
+    "id": "rel-xuande-huang-fu",
+    "from": "xuande",
+    "to": "huang-fu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宣德元年宣宗敕黄福再抚交趾；四年命与陈瑄同董漕事；七年改官南京，兼掌南京兵部。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-154",
+      "mingshi-009"
+    ]
+  },
+  {
+    "id": "rel-xuande-kuang-zhong",
+    "from": "xuande",
+    "to": "kuang-zhong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宣德五年宣宗以况钟为苏州知府，赐敕遣之，许其便宜行事；况钟在任十三年，历宣德、正统两朝。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-161",
+      "mingshi-009"
+    ]
+  },
+  {
+    "id": "rel-xuande-li-qing",
+    "from": "xuande",
+    "to": "li-qing",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "仁宗改李庆为兵部尚书，宣宗即位后命其参赞柳升军务，宣德二年病卒于交趾军中。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-150",
+      "mingshi-009"
+    ]
+  },
+  {
+    "id": "rel-xuande-mu-sheng",
+    "from": "xuande",
+    "to": "mu-sheng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宣德元年宣宗诏沐晟会柳升讨黎利，晟退兵被群臣交劾，宣宗封其章示之而不加罪。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-126",
+      "mingshi-009"
+    ]
+  },
+  {
+    "id": "rel-xuande-wang-ji",
+    "from": "xuande",
+    "to": "wang-ji",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宣德初宣宗擢王骥为兵部右侍郎，代顾佐署都察院，宣德九年实授兵部尚书。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171"
+    ]
+  },
+  {
+    "id": "rel-xuande-wei-ji",
+    "from": "xuande",
+    "to": "wei-ji",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宣德初魏骥由松江训导迁吏部考功员外郎，掌官员考课，以清介为时所称。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-158"
+    ]
+  },
+  {
+    "id": "rel-xuande-zhang-ben",
+    "from": "xuande",
+    "to": "zhang-ben",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宣德元年张本从征高煦、调兵食并抚辑降众；四年兼掌户部，宣德六年病卒，宣宗赐赙甚厚。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-157"
+    ]
+  },
+  {
+    "id": "rel-xuande-zhou-chen",
+    "from": "xuande",
+    "to": "zhou-chen",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宣德五年宣宗擢周忱为工部右侍郎，巡抚江南、总督税粮，屡加褒奖，使其得以推行平米法与济农仓。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-153",
+      "mingshi-009"
+    ]
+  },
+  {
+    "id": "rel-yang-pu-jin-youzi",
+    "from": "yang-pu",
+    "to": "jin-youzi",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "洪熙朝同以翰林、内阁身份侍从仁宗，宣德初又同预机务，是内阁中的长期同僚。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148"
+    ]
+  },
+  {
+    "id": "rel-yang-rong-xia-yuanji",
+    "from": "yang-rong",
+    "to": "xia-yuanji",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "杨荣与夏原吉同仕永乐、洪熙、宣德三朝，一参机务、一掌国计，宣德间同预辅政。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148",
+      "mingshi-149"
+    ]
+  },
+  {
+    "id": "rel-yang-shiqi-hu-ying",
+    "from": "yang-shiqi",
+    "to": "hu-ying",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "杨士奇主内阁，胡濙掌礼部，在朝贡、祭祀与靖难宽宥等事务上多有协作，共事多年。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148",
+      "mingshi-169"
+    ]
+  },
+  {
+    "id": "rel-yang-shiqi-jian-yi",
+    "from": "yang-shiqi",
+    "to": "jian-yi",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "杨士奇掌内阁、蹇义掌吏部，洪熙至宣德间共同辅政，时称蹇、杨，是内阁与六部协作的代表。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148",
+      "mingshi-149"
+    ]
+  },
+  {
+    "id": "rel-yang-shiqi-jin-youzi",
+    "from": "yang-shiqi",
+    "to": "jin-youzi",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "永乐时同直文渊阁，洪熙朝又同在内阁，参与机务与诏令起草，共事二十余年。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148"
+    ]
+  },
+  {
+    "id": "rel-yang-shiqi-yang-pu",
+    "from": "yang-shiqi",
+    "to": "yang-pu",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同为内阁大学士，宣德、正统初并称三杨；杨溥掌弘文阁时，杨士奇已居首辅之位。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148"
+    ]
+  },
+  {
+    "id": "rel-yang-sichang-li-zicheng",
+    "from": "yang-sichang",
+    "to": "li-zicheng",
+    "type": "敌对",
+    "direction": "undirected",
+    "note": "杨嗣昌主持围剿李自成等农民军，是其主要对手之一。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-252",
+      "mingshi-309"
+    ]
+  },
+  {
+    "id": "rel-yao-guangxiao-zhang-fu",
+    "from": "yao-guangxiao",
+    "to": "zhang-fu",
+    "type": "其他",
+    "direction": "undirected",
+    "note": "姚广孝与张辅之父张玉同预靖难，张玉战死东昌；姚广孝后与张辅同朝，有通家之谊。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-145",
+      "mingshi-154"
+    ]
+  },
+  {
+    "id": "rel-yingzong-cao-jixiang",
+    "from": "yingzong",
+    "to": "cao-jixiang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "曹吉祥以夺门功擢司礼监，与石亨并擅朝政；天顺五年与嗣子曹钦谋反，事败被磔。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304",
+      "mingshi-012"
+    ]
+  },
+  {
+    "id": "rel-yingzong-li-xian",
+    "from": "yingzong",
+    "to": "li-xian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "李贤天顺初入阁，英宗倚以票拟，助其裁抑石亨、曹吉祥；曹钦之乱中李贤被伤，成化二年卒。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-012",
+      "mingshi-171"
+    ]
+  },
+  {
+    "id": "rel-yingzong-qian-huanghou",
+    "from": "yingzong",
+    "to": "qian-huanghou",
+    "type": "夫妻",
+    "direction": "undirected",
+    "note": "钱皇后为英宗元配，土木后尽出中宫资财、日夜哭泣致跛一目；英宗复辟后待之如初，遗诏命与皇后同葬。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-113",
+      "mingshi-012"
+    ]
+  },
+  {
+    "id": "rel-yingzong-shi-heng",
+    "from": "yingzong",
+    "to": "shi-heng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "石亨以夺门首功封忠国公，恃宠干政；天顺三年石彪事发，石亨下狱死，英宗与之由倚重转为猜防。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-173",
+      "mingshi-012"
+    ]
+  },
+  {
+    "id": "rel-yingzong-wang-zhen",
+    "from": "yingzong",
+    "to": "wang-zhen",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "王振侍英宗于东宫，英宗即位后掌司礼监，被呼为“先生”；正统七年张太后崩后权倾中外，土木之变中死于乱军，英宗复辟后仍复其官、建旌忠祠。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304",
+      "mingshi-010"
+    ]
+  },
+  {
+    "id": "rel-yingzong-xu-youzhen",
+    "from": "yingzong",
+    "to": "xu-youzhen",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "徐有贞以夺门首谋入阁封伯，力主杀于谦；天顺元年六月与石亨争权败，下狱戍金齿。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-171",
+      "mingshi-012"
+    ]
+  },
+  {
+    "id": "rel-yingzong-yang-hong",
+    "from": "yingzong",
+    "to": "yang-hong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "杨洪镇宣府，土木后也先挟英宗至城下，杨洪奉令闭门不纳，以守边为重；景泰二年卒，赠颍国公。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-173",
+      "mingshi-010"
+    ]
+  },
+  {
+    "id": "rel-yingzong-ye-xian",
+    "from": "yingzong",
+    "to": "ye-xian",
+    "type": "敌对",
+    "direction": "directed",
+    "note": "也先以土木之役俘英宗，挟之叩关，北京城下败退；景泰元年送还英宗，后自立可汗，为部下所杀。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-328",
+      "mingshi-012"
+    ]
+  },
+  {
+    "id": "rel-yingzong-yu-qian",
+    "from": "yingzong",
+    "to": "yu-qian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "于谦在土木后力主固守、拥立景帝，保全社稷；英宗复辟后以“谋立外藩”下之于狱，天顺元年正月杀之，成化初昭雪。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-170",
+      "mingshi-012"
+    ]
+  },
+  {
+    "id": "rel-yingzong-yuan-bin",
+    "from": "yingzong",
+    "to": "yuan-bin",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "袁彬以锦衣卫校尉从英宗北狩，昼夜侍奉，天寒以体温暖帝足；英宗复辟后擢锦衣卫指挥同知，后为门达构陷调南京。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-167"
+    ]
+  },
+  {
+    "id": "rel-yongle-chen-cheng",
+    "from": "yongle",
+    "to": "chen-cheng",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "陈诚奉成祖之命五使西域，护送哈烈、撒马儿罕使臣，著《西域行程记》以报，陆路外交因之不废。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-006"
+    ]
+  },
+  {
+    "id": "rel-yongle-ji-gang",
+    "from": "yongle",
+    "to": "ji-gang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "纪纲掌锦衣卫诏狱，为成祖耳目，弄权纳贿、罗织朝臣；永乐十四年以谋反罪伏诛。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-307",
+      "mingshi-007"
+    ]
+  },
+  {
+    "id": "rel-yongle-qiu-fu",
+    "from": "yongle",
+    "to": "qiu-fu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "丘福以靖难首功封淇国公，永乐七年受命率十万骑北征，轻敌冒进，覆没于胪朐河，死后削爵徙家。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-006",
+      "mingshi-005"
+    ]
+  },
+  {
+    "id": "rel-yongle-song-li",
+    "from": "yongle",
+    "to": "song-li",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宋礼以工部尚书受命开会通河、引汶济运，又督建北京宫殿，为迁都打通漕运命脉。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-153",
+      "mingshi-006"
+    ]
+  },
+  {
+    "id": "rel-yongle-wang-jinghong",
+    "from": "yongle",
+    "to": "wang-jinghong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "王景弘与郑和同受命出使西洋，任副使，七次远航多与其役，为永乐海上事业辅弼。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-yongle-xia-yuanji",
+    "from": "yongle",
+    "to": "xia-yuanji",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "夏原吉掌户部近二十年，支撑迁都、北征与远航；永乐十九年谏止北征，下狱三年。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-149",
+      "mingshi-007"
+    ]
+  },
+  {
+    "id": "rel-yongle-xie-jin",
+    "from": "yongle",
+    "to": "xie-jin",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "解缙以迎附入直文渊阁，总裁《永乐大典》；后因立储、谒太子事下狱，死于锦衣卫狱中。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-147",
+      "mingshi-005"
+    ]
+  },
+  {
+    "id": "rel-yongle-yang-rong",
+    "from": "yongle",
+    "to": "yang-rong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "杨荣入直文渊阁预机务，成祖北征多令随行；榆木川之变中秘不发丧、定策还京。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148",
+      "mingshi-007"
+    ]
+  },
+  {
+    "id": "rel-yongle-yao-guangxiao",
+    "from": "yongle",
+    "to": "yao-guangxiao",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "姚广孝以僧人佐成祖起兵，为靖难首谋；即位后授太子少师，监修《永乐大典》。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-145",
+      "mingshi-005"
+    ]
+  },
+  {
+    "id": "rel-yongle-zhang-fu",
+    "from": "yongle",
+    "to": "zhang-fu",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "张辅以靖难勋臣之子受重用，代朱能征安南，三定交阯，成祖倚为南疆柱石。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-154",
+      "mingshi-006"
+    ]
+  },
+  {
+    "id": "rel-yongle-zheng-he",
+    "from": "yongle",
+    "to": "zheng-he",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "成祖简选郑和统率下西洋船队，前后六次遣使，赐姓郑、擢内官监太监，倚为心腹。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304",
+      "mingshi-006"
+    ]
+  },
+  {
+    "id": "rel-yu-qian-shi-heng",
+    "from": "yu-qian",
+    "to": "shi-heng",
+    "type": "政敌",
+    "direction": "directed",
+    "note": "于谦荐石亨掌京营，北京保卫战共守京师；石亨因其子石彪骄纵被于谦奏抑，怀恨，夺门后诬于谦谋立外藩。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-170",
+      "mingshi-173"
+    ]
+  },
+  {
+    "id": "rel-yu-qian-wang-zhen",
+    "from": "yu-qian",
+    "to": "wang-zhen",
+    "type": "政敌",
+    "direction": "directed",
+    "note": "于谦巡抚河南、山西，入朝不谒王振；王振党羽李锡劾其久不迁，下法司论死，后以河南吏民请留复官。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-170",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-yu-qian-xu-youzhen",
+    "from": "yu-qian",
+    "to": "xu-youzhen",
+    "type": "政敌",
+    "direction": "directed",
+    "note": "徐珵倡南迁为于谦当廷斥责，后求国子监祭酒又不遂，改名有贞；夺门后力主杀于谦，谓“不杀于谦，此举为无名”。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-170",
+      "mingshi-171"
+    ]
+  },
+  {
+    "id": "rel-yuan-chonghuan-mao-wenlong",
+    "from": "yuan-chonghuan",
+    "to": "mao-wenlong",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "袁崇焕以十二罪斩毛文龙，成为明末辽东最具争议的事件之一。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-259"
+    ]
+  },
+  {
+    "id": "rel-yuan-chonghuan-sun-chengzong",
+    "from": "yuan-chonghuan",
+    "to": "sun-chengzong",
+    "type": "师友",
+    "direction": "undirected",
+    "note": "孙承宗主持宁锦防线，重用袁崇焕；袁崇焕被下狱后，孙承宗曾力图挽救。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-250",
+      "mingshi-259"
+    ]
+  },
+  {
+    "id": "rel-zhang-ben-li-qing",
+    "from": "zhang-ben",
+    "to": "li-qing",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "张本、李庆先后掌兵部：张本宣德初任兵部尚书，李庆仁宗时改兵部，宣德二年卒于交趾军中。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-157",
+      "mingshi-150"
+    ]
+  },
+  {
+    "id": "rel-zhang-juzheng-feng-bao",
+    "from": "zhang-juzheng",
+    "to": "feng-bao",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "张居正与冯保内外合作，共同排挤高拱、推行改革。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-213",
+      "mingshi-305"
+    ]
+  },
+  {
+    "id": "rel-zhang-juzheng-gao-gong",
+    "from": "zhang-juzheng",
+    "to": "gao-gong",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "张居正与高拱由友转敌，联合冯保将高拱逐出朝廷。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-zhang-juzheng-gu-xiancheng",
+    "from": "zhang-juzheng",
+    "to": "gu-xiancheng",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "顾宪成反对张居正专权，张居正病时拒绝为其祷祝。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-231"
+    ]
+  },
+  {
+    "id": "rel-zhang-juzheng-li-chengliang",
+    "from": "zhang-juzheng",
+    "to": "li-chengliang",
+    "type": "荐举",
+    "direction": "directed",
+    "note": "张居正支持李成梁镇辽，李成梁的战功与张居正时代重合。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-213",
+      "mingshi-238"
+    ]
+  },
+  {
+    "id": "rel-zhang-juzheng-qi-jiguang",
+    "from": "zhang-juzheng",
+    "to": "qi-jiguang",
+    "type": "荐举",
+    "direction": "directed",
+    "note": "张居正支持戚继光整顿蓟镇边防，为其提供政治与财政保障。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-212",
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-zhang-juzheng-shen-shixing",
+    "from": "zhang-juzheng",
+    "to": "shen-shixing",
+    "type": "荐举",
+    "direction": "directed",
+    "note": "张居正荐申时行入阁，申时行在其死后继任首辅。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-213",
+      "mingshi-218"
+    ]
+  },
+  {
+    "id": "rel-zhang-juzheng-xu-jie",
+    "from": "zhang-juzheng",
+    "to": "xu-jie",
+    "type": "师友",
+    "direction": "undirected",
+    "note": "徐阶赏识并提携张居正，是其政治上的前辈。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-213"
+    ]
+  },
+  {
+    "id": "rel-zhang-xianzhong-li-zicheng",
+    "from": "zhang-xianzhong",
+    "to": "li-zicheng",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "张献忠与李自成同为明末农民军领袖，时而合作、时而竞争。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-309"
+    ]
+  },
+  {
+    "id": "rel-zhang-ying-yang-pu",
+    "from": "zhang-ying",
+    "to": "yang-pu",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "同为仁宗东宫旧臣，洪熙初又同预文墨之任，关系近于同僚，然张瑛事迹存世较少。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-148"
+    ]
+  },
+  {
+    "id": "rel-zheng-guifei-zhu-changxun",
+    "from": "zheng-guifei",
+    "to": "zhu-changxun",
+    "type": "母子",
+    "direction": "directed",
+    "note": "郑贵妃生福王朱常洵，神宗一度有意立其为太子。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-114",
+      "mingshi-120"
+    ]
+  },
+  {
+    "id": "rel-zheng-he-wang-jinghong",
+    "from": "zheng-he",
+    "to": "wang-jinghong",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "郑和为正使、王景弘为副使，七下西洋多同舟共事，郑和卒后由王景弘领舟师还国。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-zhengde-jiang-bin",
+    "from": "zhengde",
+    "to": "jiang-bin",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "赐姓并留豹房，导微行与亲征，封平虏伯，帝崩后下狱。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-307",
+      "mingshi-016"
+    ]
+  },
+  {
+    "id": "rel-zhengde-jiang-bin-qian-ning",
+    "from": "jiang-bin",
+    "to": "qian-ning",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "钱宁引江彬见帝，后因扑虎结怨。江彬揭其交通宁王，钱宁因而被缚。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-307"
+    ]
+  },
+  {
+    "id": "rel-zhengde-jiao-fang",
+    "from": "zhengde",
+    "to": "jiao-fang",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "以附和内廷花费得幸，元年十月入阁，五年五月致仕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306",
+      "mingshi-016"
+    ]
+  },
+  {
+    "id": "rel-zhengde-liu-jian",
+    "from": "zhengde",
+    "to": "liu-jian",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "孝宗顾命首辅。正德元年十月请诛八虎不听，当日致仕。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-016",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-zhengde-liu-jin",
+    "from": "zhengde",
+    "to": "liu-jin",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "东宫旧人，元年十月掌司礼监，五年八月下狱伏诛。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-016",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-zhengde-liu-jin-jiao-fang",
+    "from": "liu-jin",
+    "to": "jiao-fang",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "焦芳泄露韩文之谋，入阁后称瑾千岁，批答多由他润色。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-zhengde-liu-jin-liu-jian",
+    "from": "liu-jin",
+    "to": "liu-jian",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "刘健连疏请诛八虎。事泄后当日致仕，次年被宣示为奸党。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304",
+      "mingshi-016"
+    ]
+  },
+  {
+    "id": "rel-zhengde-liu-jin-zhang-yong",
+    "from": "liu-jin",
+    "to": "zhang-yong",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "同为八虎。张永恶瑾，当帝面殴之；献俘夜出檄，瑾因而伏诛。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-zhengde-qian-ning",
+    "from": "zhengde",
+    "to": "qian-ning",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "义子，掌锦衣卫。帝常枕其卧。宁王反后被揭通逆，裸缚籍家。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-307",
+      "mingshi-016"
+    ]
+  },
+  {
+    "id": "rel-zhengde-wang-qiong",
+    "from": "zhengde",
+    "to": "wang-qiong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "十年掌兵部。帝游边时居中调度，宸濠反后与杨廷和同受命居守。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-198",
+      "mingshi-016"
+    ]
+  },
+  {
+    "id": "rel-zhengde-wang-qiong-wang-yangming",
+    "from": "wang-qiong",
+    "to": "wang-yangming",
+    "type": "荐举",
+    "direction": "directed",
+    "note": "十一年王琼用守仁巡抚南赣，请给旗牌。闻宸濠反，断言其必擒。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-198",
+      "mingshi-195"
+    ]
+  },
+  {
+    "id": "rel-zhengde-wang-yangming",
+    "from": "zhengde",
+    "to": "wang-yangming",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "用为南赣巡抚。擒宸濠后亲征诸臣与他争功，他改捷奏乃还。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-195",
+      "mingshi-016"
+    ]
+  },
+  {
+    "id": "rel-zhengde-yang-tinghe",
+    "from": "zhengde",
+    "to": "yang-tinghe",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "二年十月入阁，后为首辅。南征时居守，帝崩后以遗诏收江彬。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-190",
+      "mingshi-016"
+    ]
+  },
+  {
+    "id": "rel-zhengde-yang-tinghe-jiang-bin",
+    "from": "yang-tinghe",
+    "to": "jiang-bin",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "江彬赞成亲征，廷和拒草敕并居守。帝崩后廷和定计，由太后诏收彬。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-190",
+      "mingshi-307"
+    ]
+  },
+  {
+    "id": "rel-zhengde-yang-tinghe-wang-qiong",
+    "from": "yang-tinghe",
+    "to": "wang-qiong",
+    "type": "政敌",
+    "direction": "undirected",
+    "note": "王琼诛赏多取中旨，不关内阁。杨廷和不能堪，世宗初两人交讦。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-198",
+      "mingshi-190"
+    ]
+  },
+  {
+    "id": "rel-zhengde-zhang-yong",
+    "from": "zhengde",
+    "to": "zhang-yong",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "八虎之一而特见宠。献俘夜奏诛刘瑾，宁王乱时又受命先行。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-304",
+      "mingshi-016"
+    ]
+  },
+  {
+    "id": "rel-zhengde-zhang-yong-wang-yangming",
+    "from": "zhang-yong",
+    "to": "wang-yangming",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "守仁在杭州以宸濠付张永，张永许诺不攘功，并促张忠离开江西。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-195",
+      "mingshi-304"
+    ]
+  },
+  {
+    "id": "rel-zhengde-zhu-chenhao",
+    "from": "zhengde",
+    "to": "zhu-chenhao",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "宁王靠内批复护卫。十四年六月反，七月被擒，十五年十二月伏诛。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-117",
+      "mingshi-016"
+    ]
+  },
+  {
+    "id": "rel-zhengde-zhu-chenhao-qian-ning",
+    "from": "zhu-chenhao",
+    "to": "qian-ning",
+    "type": "盟友",
+    "direction": "undirected",
+    "note": "钱宁为宸濠营复护卫，通贿赂，并用异色龙笺召其世子。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-117",
+      "mingshi-307"
+    ]
+  },
+  {
+    "id": "rel-zhengde-zhu-zhifan",
+    "from": "zhengde",
+    "to": "zhu-zhifan",
+    "type": "君臣",
+    "direction": "directed",
+    "note": "安化王。五年四月以讨刘瑾为名反于宁夏，十八日被擒，六年二月伏诛。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-117",
+      "mingshi-016"
+    ]
+  },
+  {
+    "id": "rel-zhou-chen-chen-xuan",
+    "from": "zhou-chen",
+    "to": "chen-xuan",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "周忱与陈瑄议定民运至淮安、瓜洲交兑，漕军运抵通州，兑运之法由此推行。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-153"
+    ]
+  },
+  {
+    "id": "rel-zhou-chen-huang-fu",
+    "from": "zhou-chen",
+    "to": "huang-fu",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "周忱巡抚江南整漕赋，黄福宣德四年与陈瑄同董漕事；二人同处宣德朝漕运改革之中，然无直接共事记载。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-153",
+      "mingshi-154"
+    ]
+  },
+  {
+    "id": "rel-zhou-cui",
+    "from": "zhou-yingqiu",
+    "to": "cui-chengxiu",
+    "type": "同僚",
+    "direction": "undirected",
+    "note": "一为十狗之首，一为五虎之首，都在魏忠贤门下。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-306"
+    ]
+  },
+  {
+    "id": "rel-zhu-biao-song-lian",
+    "from": "zhu-biao",
+    "to": "song-lian",
+    "type": "师生",
+    "direction": "directed",
+    "note": "宋濂为太子朱标授经，是朱标的重要儒臣老师。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-128-songlian"
+    ]
+  },
+  {
+    "id": "rel-zhu-biao-zhu-yunwen",
+    "from": "zhu-biao",
+    "to": "zhu-yunwen",
+    "type": "父子",
+    "direction": "directed",
+    "note": "朱标是朱允炆之父；朱标死后，朱允炆被立为皇太孙。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-115"
+    ]
+  },
+  {
+    "id": "rel-zhu-di-hongxi",
+    "from": "zhu-di",
+    "to": "hongxi",
+    "type": "父子",
+    "direction": "directed",
+    "note": "朱棣对长子朱高炽既倚重其监国理政，又不满其仁弱，储位在汉王争竞中多次动摇。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-008",
+      "mingshi-118"
+    ]
+  },
+  {
+    "id": "rel-zhu-gaoxu-zhu-gaosui",
+    "from": "zhu-gaoxu",
+    "to": "zhu-gaosui",
+    "type": "兄弟",
+    "direction": "undirected",
+    "note": "同为成祖之子、仁宗之弟，永乐时一度结盟争储；宣德初高煦反，高燧未同谋而获赦。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-118"
+    ]
+  },
+  {
+    "id": "rel-zhu-yunwen-zhu-di",
+    "from": "zhu-yunwen",
+    "to": "zhu-di",
+    "type": "叔侄",
+    "direction": "undirected",
+    "note": "朱允炆削藩，朱棣以“清君侧”为名发动靖难，夺取皇位。",
+    "certainty": "confirmed",
+    "sourceIds": [
+      "mingshi-004",
+      "mingshi-005"
+    ]
+  }
+]

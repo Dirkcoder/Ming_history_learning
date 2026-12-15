@@ -1,0 +1,571 @@
+[
+  {
+    "id": "map-daming-hunyi",
+    "title": "《大明混一图》",
+    "period": "明初（14世纪）",
+    "description": "现存最早的明代世界地图之一，以中国为中心，兼及中亚、欧洲与非洲。它反映的是明初人的世界观与地理知识，不是现代测绘意义上的精确地图。",
+    "image": "Historical_Materials/04_maps/da-ming-hun-yi-tu.jpg",
+    "sourceId": "commons-map-daming",
+    "license": "Public domain",
+    "credit": "Wikimedia Commons；原图藏处与来源见 Commons 文件页",
+    "places": [
+      {
+        "name": "应天（南京）",
+        "note": "明初都城，洪武朝政治中心；胡惟庸案发生地。",
+        "eventIds": [
+          "hu-weiyong-an"
+        ],
+        "personIds": [
+          "hongwu"
+        ]
+      },
+      {
+        "name": "大都（北京）",
+        "note": "元朝都城，1368年明军攻入；永乐后成为明朝首都。",
+        "eventIds": [],
+        "personIds": []
+      }
+    ]
+  },
+  {
+    "id": "map-kunyu",
+    "title": "《坤舆万国全图》",
+    "period": "万历三十年（1602）",
+    "description": "利玛窦与明代合作者绘制的世界地图，把欧洲、非洲、美洲与东亚纳入同一幅图景。它是明末西学东渐与全球贸易网络的重要见证。",
+    "image": "Historical_Materials/04_maps/kunyu-wanguo-quantu.jpg",
+    "sourceId": "commons-map-kunyu",
+    "license": "Public domain",
+    "credit": "东北大学图书馆狩野文库藏；Wikimedia Commons",
+    "places": [
+      {
+        "name": "北京",
+        "note": "利玛窦活动与《坤舆万国全图》进呈的政治中心。",
+        "eventIds": [
+          "zhang-juzheng-gaige"
+        ],
+        "personIds": [
+          "wanli"
+        ]
+      },
+      {
+        "name": "南京",
+        "note": "明末中西交流与士人网络的重要城市。",
+        "eventIds": [],
+        "personIds": []
+      }
+    ]
+  },
+  {
+    "id": "map-beijing-yongle",
+    "title": "永乐北京城图（1419—1529）",
+    "period": "永乐至嘉靖初",
+    "description": "现代复原示意图，展示永乐迁都后北京城的宫城、皇城、内城与主要城门。它不是古地图，而是帮助理解都城空间的数学化示意图。",
+    "image": "Historical_Materials/04_maps/beijing-yongle-1419.jpg",
+    "sourceId": "commons-map-beijing",
+    "license": "CC BY-SA 4.0",
+    "credit": "Bairuilong，CC BY-SA 4.0，Wikimedia Commons",
+    "places": [
+      {
+        "name": "紫禁城",
+        "note": "明清皇宫，永乐迁都后成为政治核心。",
+        "eventIds": [],
+        "personIds": []
+      },
+      {
+        "name": "北京",
+        "note": "1644年李自成攻入北京，崇祯自缢，明朝在北京的统治结束。",
+        "eventIds": [
+          "jiashen-zhibian"
+        ],
+        "personIds": [
+          "chongzhen",
+          "li-zicheng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-hongwu-border",
+    "title": "明初疆域与北元对峙",
+    "period": "洪武",
+    "description": "示意图：洪武元年明军进入元大都，元顺帝北走；云南在洪武十四年平定。开平标在塞外方向，表示北元仍在北边。坐标是相对位置，不是实测边界。",
+    "image": "Historical_Materials/04_maps/schematic-hongwu-border.svg",
+    "sourceId": "schematic-maps",
+    "license": "本项目绘制",
+    "credit": "本项目根据《明史》地理志、兵志绘制的示意图",
+    "places": [
+      {
+        "name": "应天",
+        "note": "洪武建都江表。地理志：以京畿应天诸府直隶京师。",
+        "x": 61.58,
+        "y": 56.06,
+        "eventIds": [
+          "hongwu-jiwei"
+        ],
+        "personIds": [
+          "hongwu"
+        ]
+      },
+      {
+        "name": "大都",
+        "note": "洪武元年明军入元都。大都后改北平。",
+        "x": 56.82,
+        "y": 31.56,
+        "eventIds": [
+          "beifa-dadu"
+        ],
+        "personIds": [
+          "xu-da"
+        ]
+      },
+      {
+        "name": "开平",
+        "note": "北元退往塞外后的北边方向。此点只标方位，不是开平卫城的测绘位置。",
+        "x": 56.36,
+        "y": 23.88
+      },
+      {
+        "name": "西安",
+        "note": "洪武分封，秦王等沿边就藩。此点代表关中诸王的方位。",
+        "x": 41.88,
+        "y": 49.19,
+        "eventIds": [
+          "fenfeng-fanwang"
+        ]
+      },
+      {
+        "name": "云南",
+        "note": "洪武十四年傅友德、蓝玉等取云南。",
+        "x": 29.66,
+        "y": 78.5,
+        "eventIds": [
+          "zheng-yunnan"
+        ],
+        "personIds": [
+          "lan-yu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-yongle-capital",
+    "title": "永乐迁都与北征",
+    "period": "永乐",
+    "description": "示意图：永乐元年在顺天府建北京，十九年改北京为京师。成祖多次北征，路线画向宣府以北。坐标只表示南京、北京和塞北的相对方向。",
+    "image": "Historical_Materials/04_maps/schematic-yongle-capital.svg",
+    "sourceId": "schematic-maps",
+    "license": "本项目绘制",
+    "credit": "本项目根据《明史》地理志、兵志绘制的示意图",
+    "places": [
+      {
+        "name": "南京",
+        "note": "迁都前的京师。北京宫殿告成后仍称南京。",
+        "x": 58.24,
+        "y": 64.32,
+        "eventIds": [
+          "yongle-qian-du"
+        ]
+      },
+      {
+        "name": "北京",
+        "note": "永乐元年建北京于顺天府，十九年正月改称京师。",
+        "x": 53.07,
+        "y": 39.03,
+        "eventIds": [
+          "yongle-qian-du"
+        ],
+        "personIds": [
+          "yongle"
+        ]
+      },
+      {
+        "name": "宣府",
+        "note": "北征出塞的近边军镇。兵志说永乐以后宣府称重镇。",
+        "x": 50.13,
+        "y": 36.74,
+        "eventIds": [
+          "yongle-beizheng"
+        ]
+      },
+      {
+        "name": "塞北",
+        "note": "成祖北征的方向。此点不对应某一次战役的营盘。",
+        "x": 33.04,
+        "y": 14.84,
+        "eventIds": [
+          "yongle-beizheng"
+        ],
+        "personIds": [
+          "zhu-di"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-jiubian",
+    "title": "九边与蒙古",
+    "period": "永乐至嘉靖",
+    "description": "示意图：九镇按地理志的名单从东向西排列，固原、太原偏南，因为它们不是最外一列边墙。土木堡的事件系在宣府附近。坐标是教学用相对位置。",
+    "image": "Historical_Materials/04_maps/schematic-jiubian.svg",
+    "sourceId": "schematic-maps",
+    "license": "本项目绘制",
+    "credit": "本项目根据《明史》地理志、兵志绘制的示意图",
+    "places": [
+      {
+        "name": "辽东",
+        "note": "九镇最东。兵志说东起鸭绿。",
+        "x": 80.49,
+        "y": 35.81
+      },
+      {
+        "name": "蓟州",
+        "note": "隆庆间戚继光总理蓟州、昌平、保定练兵。",
+        "x": 64.03,
+        "y": 43.44,
+        "eventIds": [
+          "qi-jiguang-jizhou"
+        ],
+        "personIds": [
+          "qi-jiguang"
+        ]
+      },
+      {
+        "name": "宣府",
+        "note": "土木之变发生在宣府以南的土木堡一带。此点取宣府镇，不另标堡城。",
+        "x": 57.31,
+        "y": 39.94,
+        "eventIds": [
+          "tumu-zhibian"
+        ],
+        "personIds": [
+          "yingzong"
+        ]
+      },
+      {
+        "name": "大同",
+        "note": "九边重镇，与宣府并称宣大。",
+        "x": 52.29,
+        "y": 43.25
+      },
+      {
+        "name": "太原",
+        "note": "太原总兵治偏头，地理志列为九镇之一。点位取太原，偏头更靠北。",
+        "x": 50.14,
+        "y": 57.06
+      },
+      {
+        "name": "榆林",
+        "note": "延绥镇后徙治榆林。地理志作榆林。",
+        "x": 42.09,
+        "y": 54.44
+      },
+      {
+        "name": "宁夏",
+        "note": "九镇之一。万历二十年宁夏兵变另有专条。",
+        "x": 32.09,
+        "y": 53.19,
+        "eventIds": [
+          "ningxia-zhiyi"
+        ]
+      },
+      {
+        "name": "固原",
+        "note": "弘治十四年设固原镇，总制府驻此。",
+        "x": 32.11,
+        "y": 68.69,
+        "eventIds": [
+          "hongzhi-bianfang"
+        ],
+        "personIds": [
+          "ma-wensheng"
+        ]
+      },
+      {
+        "name": "甘肃",
+        "note": "九镇最西。兵志说西抵嘉峪。",
+        "x": 15.57,
+        "y": 50.44
+      }
+    ]
+  },
+  {
+    "id": "map-liangjing",
+    "title": "两京十三布政使司",
+    "period": "宣德以后",
+    "description": "示意图：地理志说终明之世直隶有京师、南京，布政使司十三：山东、山西、河南、陕西、四川、湖广、浙江、江西、福建、广东、广西、云南、贵州。交址布政司在仁宣之际弃去，不画在这十三司里。点位是各司治所的大致方位。",
+    "image": "Historical_Materials/04_maps/schematic-liangjing.svg",
+    "sourceId": "schematic-maps",
+    "license": "本项目绘制",
+    "credit": "本项目根据《明史》地理志、兵志绘制的示意图",
+    "places": [
+      {
+        "name": "京师",
+        "note": "北直隶。永乐十九年定北京为京师。",
+        "x": 56.69,
+        "y": 16.4,
+        "eventIds": [
+          "yongle-qian-du"
+        ],
+        "personIds": [
+          "yongle"
+        ]
+      },
+      {
+        "name": "南京",
+        "note": "南直隶。应天诸府直隶南京。",
+        "x": 63.31,
+        "y": 47.76
+      },
+      {
+        "name": "山东",
+        "note": "布政司治济南。",
+        "x": 58.33,
+        "y": 29.4
+      },
+      {
+        "name": "山西",
+        "note": "布政司治太原。",
+        "x": 45.97,
+        "y": 24.52
+      },
+      {
+        "name": "河南",
+        "note": "布政司治开封。",
+        "x": 50.86,
+        "y": 36.8
+      },
+      {
+        "name": "陕西",
+        "note": "布政司治西安。明陕西辖境含后来的甘肃一带，此点只标西安。",
+        "x": 35.94,
+        "y": 38.96
+      },
+      {
+        "name": "四川",
+        "note": "布政司治成都。",
+        "x": 22.42,
+        "y": 53.32
+      },
+      {
+        "name": "湖广",
+        "note": "布政司治武昌。",
+        "x": 50.83,
+        "y": 53.8
+      },
+      {
+        "name": "江西",
+        "note": "布政司治南昌。",
+        "x": 55.17,
+        "y": 61.28
+      },
+      {
+        "name": "浙江",
+        "note": "布政司治杭州。",
+        "x": 67.08,
+        "y": 54.92
+      },
+      {
+        "name": "福建",
+        "note": "布政司治福州。",
+        "x": 64.72,
+        "y": 71.68
+      },
+      {
+        "name": "广东",
+        "note": "布政司治广州。",
+        "x": 47.94,
+        "y": 83.48
+      },
+      {
+        "name": "广西",
+        "note": "布政司治桂林。",
+        "x": 39.69,
+        "y": 74.92
+      },
+      {
+        "name": "贵州",
+        "note": "布政司治贵阳。永乐时增设。",
+        "x": 29.53,
+        "y": 69.4
+      },
+      {
+        "name": "云南",
+        "note": "布政司治云南府。",
+        "x": 18.97,
+        "y": 76.48,
+        "eventIds": [
+          "zheng-yunnan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-wokou",
+    "title": "嘉靖倭寇与东南海防",
+    "period": "嘉靖",
+    "description": "示意图：嘉靖倭寇主要在浙江、南直隶和福建沿海。胡宗宪总督浙直，戚继光、俞大猷在浙闽海防。点位沿海岸排列，不是某一次战斗的登陆点。",
+    "image": "Historical_Materials/04_maps/schematic-wokou.svg",
+    "sourceId": "schematic-maps",
+    "license": "本项目绘制",
+    "credit": "本项目根据《明史》地理志、兵志绘制的示意图",
+    "places": [
+      {
+        "name": "苏松",
+        "note": "倭寇北段，苏州、松江一带的海岸。",
+        "x": 49.6,
+        "y": 28.35,
+        "eventIds": [
+          "jiajing-wokou"
+        ]
+      },
+      {
+        "name": "宁波",
+        "note": "市舶曾通日本的港口。嘉靖海防的浙东一侧。",
+        "x": 51.83,
+        "y": 36.06,
+        "eventIds": [
+          "jiajing-wokou"
+        ],
+        "personIds": [
+          "hu-zongxian"
+        ]
+      },
+      {
+        "name": "台州",
+        "note": "戚继光在浙江练兵、抗倭的主要地区之一。",
+        "x": 51.4,
+        "y": 43.18,
+        "eventIds": [
+          "hu-qi-kangwo"
+        ],
+        "personIds": [
+          "qi-jiguang"
+        ]
+      },
+      {
+        "name": "福州",
+        "note": "福建海防。俞大猷、戚继光都曾在福建作战。",
+        "x": 44.33,
+        "y": 58.35,
+        "eventIds": [
+          "hu-qi-kangwo"
+        ],
+        "personIds": [
+          "yu-dayou"
+        ]
+      },
+      {
+        "name": "广州",
+        "note": "市舶通占城、暹罗和西洋诸国。此点表示南海一侧，不是嘉靖倭寇的中心。",
+        "x": 24.2,
+        "y": 75.71
+      }
+    ]
+  },
+  {
+    "id": "map-late-ming",
+    "title": "万历末至崇祯的辽东与农民军",
+    "period": "万历末至崇祯",
+    "description": "示意图分成两块：辽东的萨尔浒、宁远、松山，以及陕北、河南、四川和北京的农民军路线。山海关画在两者之间。坐标只区分东北战场和内地，不表示进军的精确路线。",
+    "image": "Historical_Materials/04_maps/schematic-late-ming.svg",
+    "sourceId": "schematic-maps",
+    "license": "本项目绘制",
+    "credit": "本项目根据《明史》地理志、兵志绘制的示意图",
+    "places": [
+      {
+        "name": "沈阳",
+        "note": "萨尔浒之战在辽东。此点取沈阳一带，不是吉林崖的堡垒位置。",
+        "x": 77.06,
+        "y": 21.0,
+        "eventIds": [
+          "saerhu-zhizhan"
+        ],
+        "personIds": [
+          "yang-hao"
+        ]
+      },
+      {
+        "name": "宁远",
+        "note": "天启六年袁崇焕守宁远。",
+        "x": 68.88,
+        "y": 26.9,
+        "eventIds": [
+          "ningyuan-zhizhan"
+        ],
+        "personIds": [
+          "yuan-chonghuan"
+        ]
+      },
+      {
+        "name": "松山",
+        "note": "崇祯十四年洪承畴被困松山，次年松山失守。",
+        "x": 70.06,
+        "y": 24.7,
+        "eventIds": [
+          "songjin-zhizhan"
+        ],
+        "personIds": [
+          "hong-chengchou"
+        ]
+      },
+      {
+        "name": "山海关",
+        "note": "辽东走廊西口。崇祯十七年吴三桂与清军在此击败李自成。",
+        "x": 65.91,
+        "y": 30.0,
+        "eventIds": [
+          "jiashen-zhibian"
+        ],
+        "personIds": [
+          "wu-sangui"
+        ]
+      },
+      {
+        "name": "北京",
+        "note": "崇祯十七年三月李自成进入北京。",
+        "x": 55.79,
+        "y": 30.5,
+        "eventIds": [
+          "jiashen-zhibian"
+        ],
+        "personIds": [
+          "chongzhen",
+          "li-zicheng"
+        ]
+      },
+      {
+        "name": "陕北",
+        "note": "李自成在陕西起兵。点位取延安一带。",
+        "x": 34.82,
+        "y": 47.05,
+        "eventIds": [
+          "li-zicheng-qiyi"
+        ],
+        "personIds": [
+          "li-zicheng"
+        ]
+      },
+      {
+        "name": "潼关",
+        "note": "崇祯十六年孙传庭在潼关战败，李自成随后进入西安。",
+        "x": 37.12,
+        "y": 57.25,
+        "eventIds": [
+          "tongguan-zhibian"
+        ]
+      },
+      {
+        "name": "成都",
+        "note": "张献忠入四川后以成都为基地。",
+        "x": 18.39,
+        "y": 76.65,
+        "eventIds": [
+          "zhang-xianzhong-qiyi"
+        ],
+        "personIds": [
+          "zhang-xianzhong"
+        ]
+      }
+    ]
+  }
+]

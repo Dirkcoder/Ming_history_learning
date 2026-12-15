@@ -1,0 +1,196 @@
+{
+  "key": "daminglv",
+  "title": "大明律",
+  "description": "《大明律》30卷460条，明代基本法典。",
+  "source_url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%98%8E%E5%BE%8B",
+  "retrieved_at": "2026-11-24T16:32:14+08:00",
+  "license": "原文属公版；维基文库转录文本按其站点许可（CC BY-SA 4.0 / GFDL）使用",
+  "volumes": 30,
+  "missing": 0,
+  "chars": 255956,
+  "sha256": "dc086479a345a8d46cf708af4754237ee8cecdf5f0df284c1e890a9a332c36f5",
+  "files": [
+    {
+      "title": "大明律/01",
+      "file": "volume_001",
+      "chars": 29466,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/02",
+      "file": "volume_002",
+      "chars": 12838,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/03",
+      "file": "volume_003",
+      "chars": 7560,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/04",
+      "file": "volume_004",
+      "chars": 10065,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/05",
+      "file": "volume_005",
+      "chars": 6209,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/06",
+      "file": "volume_006",
+      "chars": 13688,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/07",
+      "file": "volume_007",
+      "chars": 12968,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/08",
+      "file": "volume_008",
+      "chars": 2672,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/09",
+      "file": "volume_009",
+      "chars": 1055,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/10",
+      "file": "volume_010",
+      "chars": 2900,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/11",
+      "file": "volume_011",
+      "chars": 3039,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/12",
+      "file": "volume_012",
+      "chars": 7220,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/13",
+      "file": "volume_013",
+      "chars": 9659,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/14",
+      "file": "volume_014",
+      "chars": 14624,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/15",
+      "file": "volume_015",
+      "chars": 4525,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/16",
+      "file": "volume_016",
+      "chars": 5331,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/17",
+      "file": "volume_017",
+      "chars": 7079,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/18",
+      "file": "volume_018",
+      "chars": 21697,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/19",
+      "file": "volume_019",
+      "chars": 10852,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/20",
+      "file": "volume_020",
+      "chars": 13047,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/21",
+      "file": "volume_021",
+      "chars": 1713,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/22",
+      "file": "volume_022",
+      "chars": 12936,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/23",
+      "file": "volume_023",
+      "chars": 6911,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/24",
+      "file": "volume_024",
+      "chars": 5050,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/25",
+      "file": "volume_025",
+      "chars": 3903,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/26",
+      "file": "volume_026",
+      "chars": 4014,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/27",
+      "file": "volume_027",
+      "chars": 5830,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/28",
+      "file": "volume_028",
+      "chars": 14992,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/29",
+      "file": "volume_029",
+      "chars": 2098,
+      "status": "downloaded"
+    },
+    {
+      "title": "大明律/30",
+      "file": "volume_030",
+      "chars": 1235,
+      "status": "downloaded"
+    }
+  ],
+  "available_volumes": 30,
+  "recleaned_at": "2026-11-24"
+}
